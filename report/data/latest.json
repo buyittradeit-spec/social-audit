@@ -1,771 +1,118 @@
 {
-  "generated": "2026-12-09T13:32:02.607645-05:00",
+  "generated": "2026-12-09T16:43:42.136762-05:00",
   "results": [
     {
-      "platform": "Site: buyittradeit.com",
-      "status": "ok",
-      "note": "",
-      "profile": {
-        "home_title": "BUYITTRADEIT \u2014 Free Futures & Day Trading Tools",
-        "home_description": "Free futures & day trading tools: volatility calculator, gap fill odds, macro data, eval pacing tracker and paper trading. Built from 20 years trading ES & NQ.",
-        "home_og_image": "https://buyittradeit.com/og-image.png"
-      },
-      "stats": {
-        "sitemap_urls": 21,
-        "pages_crawled": 24,
-        "avg_words_per_page": 472,
-        "avg_response_s": 0.2
-      },
-      "findings": [
-        {
-          "severity": "high",
-          "title": "2 of 24 pages with no meta description",
-          "fix": "Add a 140-160 char description; it is the snippet people see in Google.",
-          "detail": "e.g. /poster",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "high",
-          "title": "4 of 24 pages with no og:image (bare links when shared)",
-          "fix": "Add <meta property=\"og:image\"> (1200x630). Without it, links posted to X, Bluesky, Pinterest, Discord show no picture and get far fewer clicks.",
-          "detail": "e.g. /poster, /poster/recap, /poster/overlay",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "low",
-          "title": "4 of 24 pages missing og:title / og:description",
-          "fix": "Add og:title and og:description so share cards have text.",
-          "detail": "e.g. /poster, /poster/recap, /poster/overlay",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "low",
-          "title": "2 of 24 pages missing twitter:card",
-          "fix": "Add <meta name=\"twitter:card\" content=\"summary_large_image\"> for big preview cards on X.",
-          "detail": "e.g. /poster/recap, /poster/overlay",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "high",
-          "title": "1 of 24 pages set to noindex",
-          "fix": "Remove the noindex meta/header unless you truly want them hidden from Google.",
-          "detail": "e.g. /poster/overlay",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "low",
-          "title": "1 of 24 titles shorter than 20 or longer than 65 chars",
-          "fix": "Keep titles 30-60 characters so Google doesn't cut them off.",
-          "detail": "e.g. /rollover",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "low",
-          "title": "1 of 24 descriptions shorter than 70 or longer than 170 chars",
-          "fix": "Aim for 140-160 characters.",
-          "detail": "e.g. /rollover",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "low",
-          "title": "1 of 24 thin pages (under 150 words of text)",
-          "fix": "Add a short how-to, FAQ, or use cases. Search engines rank pages that explain what the tool does.",
-          "detail": "e.g. /blackjack",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "low",
-          "title": "4 of 24 pages with images missing alt text",
-          "fix": "Describe images in alt text \u2014 helps image search and accessibility.",
-          "detail": "e.g. /, /deals, /avatar",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "low",
-          "title": "4 of 24 pages with affiliate links lacking rel=\"sponsored\" or nofollow",
-          "fix": "Add rel=\"sponsored noopener\" to affiliate links; Google asks for it and it protects rankings.",
-          "detail": "e.g. /, /privacy-policy, /chart-reader",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "low",
-          "title": "7 of 24 pages with no structured data (JSON-LD)",
-          "fix": "Add Product / SoftwareApplication JSON-LD so Google can show price and rating rich results.",
-          "detail": "e.g. /app, /blackjack, /poster, /poster/recap \u2026",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "medium",
-          "title": "4 pages missing the Ko-fi footer (your site rule)",
-          "fix": "Add the amber 'Support me on Ko-fi' footer.",
-          "detail": "e.g. /poster, /poster/recap, /poster/overlay",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "medium",
-          "title": "4 pages share a duplicate title",
-          "fix": "Give each page its own title so they don't compete with each other.",
-          "detail": "e.g. \"BUYITTRADEIT \u2014 Free Futures & Day Trading Tools\" used 2x",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "medium",
-          "title": "2 pages share a duplicate meta description",
-          "fix": "Give each page its own meta description so they don't compete with each other.",
-          "detail": "e.g. \"Free futures & day trading tools: volatility calculator, gap fill odds\" used 2x",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "medium",
-          "title": "1 pages in the sitemap that no other page links to",
-          "fix": "Link them from the home page or a section page \u2014 unlinked pages get crawled rarely and rank poorly.",
-          "detail": "e.g. /avatar",
-          "platform": "Site: buyittradeit.com"
-        }
-      ],
-      "top_posts": [
-        {
-          "title": "/",
-          "url": "https://buyittradeit.com/",
-          "inbound_links": 17
-        },
-        {
-          "title": "/ib-levels/",
-          "url": "https://buyittradeit.com/ib-levels/",
-          "inbound_links": 10
-        },
-        {
-          "title": "/pivots/",
-          "url": "https://buyittradeit.com/pivots/",
-          "inbound_links": 10
-        },
-        {
-          "title": "/expected-move/",
-          "url": "https://buyittradeit.com/expected-move/",
-          "inbound_links": 10
-        },
-        {
-          "title": "/rollover/",
-          "url": "https://buyittradeit.com/rollover/",
-          "inbound_links": 9
-        }
-      ]
-    },
-    {
-      "platform": "Site: buyitprintables.com",
-      "status": "ok",
-      "note": "",
-      "profile": {
-        "home_title": "BuyIt Printables \u2014 browser software, tools, games & printables",
-        "home_description": "Low-cost software that runs in your browser: video editor, games, trading, business and automotive tools, AI makers, plus printables, planners and a free 3D\u2026",
-        "home_og_image": "https://buyitprintables.com/img/og/home.jpg"
-      },
-      "stats": {
-        "sitemap_urls": 441,
-        "pages_crawled": 600,
-        "avg_words_per_page": 764,
-        "avg_response_s": 0.09
-      },
-      "findings": [
-        {
-          "severity": "high",
-          "title": "1 of 600 pages with no meta description",
-          "fix": "Add a 140-160 char description; it is the snippet people see in Google.",
-          "detail": "e.g. /critter-crew-app",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "high",
-          "title": "2 of 600 pages with no og:image (bare links when shared)",
-          "fix": "Add <meta property=\"og:image\"> (1200x630). Without it, links posted to X, Bluesky, Pinterest, Discord show no picture and get far fewer clicks.",
-          "detail": "e.g. /critter-crew, /critter-crew-app",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "low",
-          "title": "1 of 600 pages missing og:title / og:description",
-          "fix": "Add og:title and og:description so share cards have text.",
-          "detail": "e.g. /critter-crew-app",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "high",
-          "title": "1 of 600 pages set to noindex",
-          "fix": "Remove the noindex meta/header unless you truly want them hidden from Google.",
-          "detail": "e.g. /critter-crew-app",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "low",
-          "title": "2 of 600 pages with zero or multiple <h1>",
-          "fix": "Use exactly one H1 per page with the main keyword.",
-          "detail": "e.g. /ecards, /frog-avatar-app",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "low",
-          "title": "3 of 600 descriptions shorter than 70 or longer than 170 chars",
-          "fix": "Aim for 140-160 characters.",
-          "detail": "e.g. /cozy-cabin-set, /baby-feeding-sleep-tracker, /ai-clips",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "low",
-          "title": "11 of 600 thin pages (under 150 words of text)",
-          "fix": "Add a short how-to, FAQ, or use cases. Search engines rank pages that explain what the tool does.",
-          "detail": "e.g. /gig-rush, /greasy-spoon, /midnight-fishing, /orbit-defender \u2026",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "low",
-          "title": "294 of 600 pages with images missing alt text",
-          "fix": "Describe images in alt text \u2014 helps image search and accessibility.",
-          "detail": "e.g. /, /card-maker, /chore-chart-generator, /christmas \u2026",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "low",
-          "title": "544 of 600 pages with affiliate links lacking rel=\"sponsored\" or nofollow",
-          "fix": "Add rel=\"sponsored noopener\" to affiliate links; Google asks for it and it protects rankings.",
-          "detail": "e.g. /, /3d-printables, /brightzy, /budget-finance \u2026",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "low",
-          "title": "501 of 600 pages with no structured data (JSON-LD)",
-          "fix": "Add Product / SoftwareApplication JSON-LD so Google can show price and rating rich results.",
-          "detail": "e.g. /3d-printables, /brightzy, /budget-finance, /business-templates \u2026",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "medium",
-          "title": "2 pages missing the Ko-fi footer (your site rule)",
-          "fix": "Add the amber 'Support me on Ko-fi' footer.",
-          "detail": "e.g. /terms, /frog-avatar-app",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "low",
-          "title": "15 pages without share buttons (your site rule)",
-          "fix": "Add the share row (X, Bluesky, Facebook, Threads, Pinterest, Copy link).",
-          "detail": "e.g. /gig-rush, /greasy-spoon, /midnight-fishing, /orbit-defender \u2026",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "medium",
-          "title": "117 pages with no Amazon link (your 1-3 per page rule)",
-          "fix": "Add 1-3 relevant Amazon picks using the section's tracking ID.",
-          "detail": "e.g. /brightzy, /card-maker, /chore-chart-generator, /christmas \u2026",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "medium",
-          "title": "159 pages share a duplicate title",
-          "fix": "Give each page its own title so they don't compete with each other.",
-          "detail": "e.g. \"Become an Affiliate | BuyIt Printables\" used 2x",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "medium",
-          "title": "159 pages share a duplicate meta description",
-          "fix": "Give each page its own meta description so they don't compete with each other.",
-          "detail": "e.g. \"Share BuyIt Printables and earn a commission on every sale you send ou\" used 2x",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "medium",
-          "title": "5 pages in the sitemap that no other page links to",
-          "fix": "Link them from the home page or a section page \u2014 unlinked pages get crawled rarely and rank poorly.",
-          "detail": "e.g. /christmas-tree-ornaments-printable, /ornaments, /cozy-cabin-set, /realistic-armadillo-desert-set \u2026",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "high",
-          "title": "1 broken URLs (4xx/5xx)",
-          "fix": "Fix or redirect them; broken links waste crawl budget and lose visitors.",
-          "detail": "e.g. /cdn-cgi/l/email-protection \u2192 404",
-          "platform": "Site: buyitprintables.com"
-        }
-      ],
-      "top_posts": [
-        {
-          "title": "/terms",
-          "url": "https://buyitprintables.com/terms",
-          "inbound_links": 599
-        },
-        {
-          "title": "/privacy",
-          "url": "https://buyitprintables.com/privacy",
-          "inbound_links": 599
-        },
-        {
-          "title": "/",
-          "url": "https://buyitprintables.com/",
-          "inbound_links": 583
-        },
-        {
-          "title": "/3d-printables",
-          "url": "https://buyitprintables.com/3d-printables",
-          "inbound_links": 566
-        },
-        {
-          "title": "/christmas",
-          "url": "https://buyitprintables.com/christmas",
-          "inbound_links": 566
-        }
-      ]
-    },
-    {
       "platform": "YouTube",
-      "status": "skipped",
-      "note": "Add a YOUTUBE_API_KEY secret (free, Google Cloud console \u2192 YouTube Data API v3).",
-      "profile": {},
-      "stats": {},
-      "findings": [],
-      "top_posts": []
-    },
-    {
-      "platform": "Twitch",
-      "status": "skipped",
-      "note": "Add TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET secrets (free app at dev.twitch.tv/console).",
-      "profile": {},
-      "stats": {},
-      "findings": [],
-      "top_posts": []
-    },
-    {
-      "platform": "Kick",
-      "status": "skipped",
-      "note": "Add KICK_CLIENT_ID / KICK_CLIENT_SECRET secrets (kick.com \u2192 Settings \u2192 Developer \u2192 create app).",
-      "profile": {},
-      "stats": {},
-      "findings": [],
-      "top_posts": []
-    },
-    {
-      "platform": "Dailymotion",
       "status": "ok",
       "note": "",
       "profile": {
-        "screenname": "buyittradeit",
-        "followers_total": 4,
-        "videos_total": 52,
-        "views_total": 14,
-        "url": "https://www.dailymotion.com/buyit_pzd38"
+        "title": "buyittradeit ",
+        "subscribers": 523,
+        "total_views": 22541,
+        "videos": 264,
+        "country": "US"
       },
       "stats": {
-        "posts_analyzed": 52,
-        "avg_views": 0.3,
-        "median_views": 0.0,
-        "total_views": 14,
-        "posts_per_week": 6.5,
-        "days_since_last_post": 3,
-        "zero_views_posts": 39,
-        "avg_views_with_link": 0.3,
-        "avg_views_no_link": 0.2,
-        "best_weekday": "Sun (avg 0.7)",
-        "best_hour_local": "22:00 (avg 1.0)"
+        "avg_views_shorts": 199.4,
+        "avg_views_long": 26.2,
+        "posts_analyzed": 200,
+        "avg_views": 95.5,
+        "median_views": 8.0,
+        "total_views": 19094,
+        "posts_per_week": 2.9,
+        "days_since_last_post": 0,
+        "zero_views_posts": 17,
+        "breakout_posts": 53,
+        "avg_views_with_link": 135.3,
+        "avg_views_no_link": 45.8,
+        "avg_views_hashtags": 227.5,
+        "avg_views_no_hashtags": 69.4,
+        "best_weekday": "Wed (avg 293.0)",
+        "best_hour_local": "12:00 (avg 792.3)"
       },
       "findings": [
         {
           "severity": "low",
-          "title": "No website on the Dailymotion profile",
-          "fix": "Set your website to buyittradeit.com or buyitprintables.com.",
+          "title": "No channel trailer for new visitors",
+          "fix": "Set a 30-60s trailer so non-subscribers see what the channel is about.",
           "detail": "",
-          "platform": "Dailymotion"
-        },
-        {
-          "severity": "medium",
-          "title": "52 of 52 videos have no tags",
-          "fix": "Dailymotion search leans on tags \u2014 add 5-10 per video.",
-          "detail": "e.g. Traveling Time with AI \u2013 Part 1: The Two Bushes; Tradingview; Chart Reader: Is This Chart Bullish or Bearish? Free AI Tool",
-          "platform": "Dailymotion"
-        },
-        {
-          "severity": "medium",
-          "title": "16 of 52 videos have little or no description",
-          "fix": "Add 2-3 sentences describing the tool plus the link to it.",
-          "detail": "e.g. Tradingview; Turn Your Stream Into Shorts Free with BuyitStreams; We Voted Out the Wrong Kid - Clanker Imposter",
-          "platform": "Dailymotion"
-        },
-        {
-          "severity": "medium",
-          "title": "21 of 52 tool ad videos don't link to your sites",
-          "fix": "These are ads \u2014 every description should link straight to the tool's page.",
-          "detail": "",
-          "platform": "Dailymotion"
+          "platform": "YouTube"
         },
         {
           "severity": "high",
-          "title": "75% of posts got 0 views",
-          "fix": "Posts are not being shown to anyone. Check for labels/flags on the account, and test posts without links, with an image, at a different time of day.",
-          "detail": "",
-          "platform": "Dailymotion"
-        }
-      ],
-      "top_posts": [
-        {
-          "title": "Dragons climax",
-          "url": "https://www.dailymotion.com/video/xbl4jm2",
-          "views": 2,
-          "date": "2026-10-10"
+          "title": "1 video(s) marked Made for Kids",
+          "fix": "Studio \u2192 Content \u2192 select \u2192 Edit \u2192 Audience \u2192 'No, it's not made for kids'. These get almost no recommendations.",
+          "detail": "e.g. buyittradeit  Live Stream",
+          "platform": "YouTube"
         },
-        {
-          "title": "Traveling Time with AI \u2013 Part 1: The Two Bushes",
-          "url": "https://www.dailymotion.com/video/xc2wg1a",
-          "views": 1,
-          "date": "2026-12-06"
-        },
-        {
-          "title": "Trader Volatility Toolkit Pro",
-          "url": "https://www.dailymotion.com/video/xbyhqjq",
-          "views": 1,
-          "date": "2026-11-20"
-        },
-        {
-          "title": "IB Levels Calculator for NQ & ES Futures (Free)",
-          "url": "https://www.dailymotion.com/video/xbxmkyu",
-          "views": 1,
-          "date": "2026-11-17"
-        },
-        {
-          "title": "White noise maker",
-          "url": "https://www.dailymotion.com/video/xbwelji",
-          "views": 1,
-          "date": "2026-11-13"
-        }
-      ]
-    },
-    {
-      "platform": "Odysee",
-      "status": "ok",
-      "note": "",
-      "profile": {
-        "name": "@buyittradeit",
-        "title": "Chess, Futures trading",
-        "claims": 2
-      },
-      "stats": {
-        "posts_analyzed": 2,
-        "note": "Odysee view counts unavailable without login; checked metadata only."
-      },
-      "findings": [
         {
           "severity": "medium",
-          "title": "No channel tags on Odysee",
-          "fix": "Add tags (trading, futures, stocks, livestream) \u2014 Odysee discovery is tag-driven.",
-          "detail": "",
-          "platform": "Odysee"
+          "title": "167 of 200 videos have no tags",
+          "fix": "Add 5-10 tags: topic, ticker/market, 'futures trading', tool name.",
+          "detail": "e.g. Will $NVDA hold up $QQQ $SOXL #NQ_F $TSLA $SPCX; Bitcoin: The Weekend Reversal \u2014 Capitulation or Re; Music charts and chill",
+          "platform": "YouTube"
+        },
+        {
+          "severity": "medium",
+          "title": "118 of 200 videos have short descriptions (<200 chars)",
+          "fix": "First 2 lines = keyword summary; then links, chapters, and hashtags. YouTube search reads descriptions.",
+          "detail": "e.g. #NQ_F #ES_F with DJ  FROGGY; Free ai clips; #NQ_F #ES_F",
+          "platform": "YouTube"
+        },
+        {
+          "severity": "medium",
+          "title": "99 of 200 videos don't link to your sites",
+          "fix": "Put buyittradeit.com / buyitprintables.com (and the relevant affiliate link) in the first 2 lines of every description.",
+          "detail": "e.g. Traveling Time with AI \u2013 Part 1: The Two Bushes; Trader Volatility Toolkit Pro; $DOGE Fading This Weekend? My Kraken Position",
+          "platform": "YouTube"
         },
         {
           "severity": "low",
-          "title": "No Odysee channel cover image",
-          "fix": "Upload a cover banner.",
-          "detail": "",
-          "platform": "Odysee"
-        },
-        {
-          "severity": "low",
-          "title": "2 of 2 uploads don't link to your sites",
-          "fix": "Add your site link in each description.",
-          "detail": "",
-          "platform": "Odysee"
-        }
-      ],
-      "top_posts": []
-    },
-    {
-      "platform": "Bluesky",
-      "status": "ok",
-      "note": "",
-      "profile": {
-        "handle": "buyittradeit.bsky.social",
-        "followers": 67,
-        "following": 93,
-        "posts": 193
-      },
-      "stats": {
-        "posts_analyzed": 179,
-        "avg_engagement": 0.3,
-        "median_engagement": 0.0,
-        "total_engagement": 58,
-        "posts_per_week": 2.4,
-        "days_since_last_post": 0,
-        "zero_engagement_posts": 136,
-        "avg_engagement_with_link": 0.4,
-        "avg_engagement_no_link": 0.3,
-        "avg_engagement_hashtags": 0.5,
-        "avg_engagement_no_hashtags": 0.2,
-        "best_weekday": "Fri (avg 0.5)",
-        "best_hour_local": "08:00 (avg 1.4)"
-      },
-      "findings": [
-        {
-          "severity": "low",
-          "title": "No Bluesky banner image",
-          "fix": "Add a banner \u2014 profiles without one look inactive.",
-          "detail": "",
-          "platform": "Bluesky"
+          "title": "77 titles are under 20 or over 70 characters",
+          "fix": "Aim for 40-60 chars with the hook/keyword first.",
+          "detail": "e.g. ai clips scifi; IB Levels; Free ai clips",
+          "platform": "YouTube"
         },
         {
           "severity": "info",
-          "title": "Using a .bsky.social handle",
-          "fix": "You can switch your handle to your own domain (e.g. @buyittradeit.com) \u2014 a free verified-looking handle that also links your site.",
+          "title": "Shorts average more views (199 vs 26)",
+          "fix": "Lean into Shorts for reach; use the other format to convert viewers.",
           "detail": "",
-          "platform": "Bluesky"
-        },
-        {
-          "severity": "medium",
-          "title": "13 link posts show a card with no image",
-          "fix": "Your page is missing og:image (see the Site section) or the card was attached before it loaded.",
-          "detail": "",
-          "platform": "Bluesky"
-        },
-        {
-          "severity": "low",
-          "title": "20 images posted without alt text",
-          "fix": "Add alt text \u2014 Bluesky users and feeds favor it.",
-          "detail": "",
-          "platform": "Bluesky"
-        },
-        {
-          "severity": "medium",
-          "title": "76% of posts got 0 engagement (small audience: 67 followers)",
-          "fix": "Not a penalty \u2014 just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, post at your best hour (below), and follow/engage with people who post about the same topics.",
-          "detail": "",
-          "platform": "Bluesky"
+          "platform": "YouTube"
         }
       ],
       "top_posts": [
         {
-          "title": "New free tool: Midnight Fishing \ud83c\udfa3 a free retro fishing game you can play in your browser\n\nPlay: buyi",
-          "url": "https://bsky.app/profile/buyittradeit.bsky.social/post/3mz6cskjvkk2x",
-          "engagement": 8,
+          "title": "You failed ONE day, not your eval \ud83d\ude24 30% off trader tools #Shorts",
+          "url": "https://youtu.be/YMVs4RS9H_A",
+          "views": 6999,
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Free Tools for Streamers: Post Everywhere, Recap & QR Overlay \ud83d\udd34",
+          "url": "https://youtu.be/0UbsrKRHGdE",
+          "views": 2933,
+          "date": "2026-10-20"
+        },
+        {
+          "title": "NQ for life rap version",
+          "url": "https://youtu.be/jJi3vnevMeI",
+          "views": 1479,
+          "date": "2026-09-06"
+        },
+        {
+          "title": "Midnight Fishing \ud83c\udfa3 Free Retro Game \u2013 Play in Your Browser",
+          "url": "https://youtu.be/gqI3YF9LDbI",
+          "views": 1243,
           "date": "2026-10-31"
         },
         {
-          "title": "New track \ud83c\udfb6 Limit Order. Made this one with Suno, hope you vibe with it! Full songs + live trading s",
-          "url": "https://bsky.app/profile/buyittradeit.bsky.social/post/3mxwt4nsx3s26",
-          "engagement": 3,
-          "date": "2026-10-15"
-        },
-        {
-          "title": "Risk first: before you click buy, know where you're wrong. Set the stop, size the trade so a loss is",
-          "url": "https://bsky.app/profile/buyittradeit.bsky.social/post/3n3dezhzwvk2k",
-          "engagement": 2,
-          "date": "2026-11-27"
-        },
-        {
-          "title": "BuyIt Printables \u2014 browser software, tools, games & printables - Black Friday is here now buyitprint",
-          "url": "https://bsky.app/profile/buyittradeit.bsky.social/post/3n3bhhgbr3k2e",
-          "engagement": 2,
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Play Putt Party free on BuyIt Printables: buyitprintables.com\n\n9 holes of retro pixel mini golf righ",
-          "url": "https://bsky.app/profile/buyittradeit.bsky.social/post/3mznzi3nef22w",
-          "engagement": 2,
-          "date": "2026-11-06"
+          "title": "We Voted Out the Wrong Kid - Clanker Imposter",
+          "url": "https://youtu.be/P-Vro6BWxHs",
+          "views": 1238,
+          "date": "2026-10-31"
         }
       ]
-    },
-    {
-      "platform": "Mastodon",
-      "status": "ok",
-      "note": "",
-      "profile": {
-        "acct": "@buyittradeit@mastodon.social",
-        "followers": 3,
-        "following": 18,
-        "posts": 32,
-        "bot": false
-      },
-      "stats": {
-        "posts_analyzed": 27,
-        "avg_engagement": 0.3,
-        "median_engagement": 0.0,
-        "total_engagement": 7,
-        "posts_per_week": 9.9,
-        "days_since_last_post": 0,
-        "zero_engagement_posts": 22,
-        "avg_engagement_with_link": 0.4,
-        "avg_engagement_no_link": 0.2,
-        "avg_engagement_hashtags": 0.3,
-        "avg_engagement_no_hashtags": 0.1,
-        "best_weekday": "Thu (avg 0.8)",
-        "best_hour_local": "18:00 (avg 1.0)"
-      },
-      "findings": [
-        {
-          "severity": "low",
-          "title": "No header image",
-          "fix": "Upload a header banner.",
-          "detail": "",
-          "platform": "Mastodon"
-        },
-        {
-          "severity": "medium",
-          "title": "4 posts marked sensitive/CW",
-          "fix": "Drop the content warning on normal posts; it hides them behind a click.",
-          "detail": "",
-          "platform": "Mastodon"
-        },
-        {
-          "severity": "medium",
-          "title": "1 images without alt text",
-          "fix": "Mastodon culture strongly favors alt text; many users won't boost images without it.",
-          "detail": "",
-          "platform": "Mastodon"
-        },
-        {
-          "severity": "medium",
-          "title": "81% of posts got 0 engagement (small audience: 3 followers)",
-          "fix": "Not a penalty \u2014 just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, post at your best hour (below), and follow/engage with people who post about the same topics.",
-          "detail": "",
-          "platform": "Mastodon"
-        }
-      ],
-      "top_posts": [
-        {
-          "title": "On Fed days, the 2:00 PM ET statement and the 2:30 press conference can move ES and NQ quickly, and ",
-          "url": "https://mastodon.social/@buyittradeit/117645765454387939",
-          "engagement": 3,
-          "date": "2026-11-19"
-        },
-        {
-          "title": "Nasdaq futures (NQ) expected moves, mapped out. Anchor 26,895.50. One standard deviation today is \u00b15",
-          "url": "https://mastodon.social/@buyittradeit/117742315263002547",
-          "engagement": 1,
-          "date": "2026-12-06"
-        },
-        {
-          "title": "Bitcoin is about 30% lower than this time last year, hovering around $64K.  Largest put position on ",
-          "url": "https://mastodon.social/@buyittradeit/117666955428821422",
-          "engagement": 1,
-          "date": "2026-11-23"
-        },
-        {
-          "title": "Kraken is giving away \u20ac500,000 to one winner in its Holiday Deposit Sweepstakes (Nov 20 \u2013 Jan 7). En",
-          "url": "https://mastodon.social/@buyittradeit/117650127244989148",
-          "engagement": 1,
-          "date": "2026-11-20"
-        },
-        {
-          "title": "A free seasonality heatmap for the S&amp;P 500 and the Nasdaq-100. You can also drop in a CSV from Y",
-          "url": "https://mastodon.social/@buyittradeit/117649421978814625",
-          "engagement": 1,
-          "date": "2026-11-20"
-        }
-      ]
-    },
-    {
-      "platform": "Threads",
-      "status": "skipped",
-      "note": "Add a THREADS_ACCESS_TOKEN secret (Meta developer app with threads_basic + threads_manage_insights).",
-      "profile": {},
-      "stats": {},
-      "findings": [],
-      "top_posts": []
-    },
-    {
-      "platform": "Reddit",
-      "status": "skipped",
-      "note": "No username in config.yml",
-      "profile": {},
-      "stats": {},
-      "findings": [],
-      "top_posts": []
-    },
-    {
-      "platform": "Tumblr",
-      "status": "ok",
-      "note": "",
-      "profile": {},
-      "stats": {
-        "note": "No TUMBLR_API_KEY: metadata from RSS only (no notes counts).",
-        "posts_analyzed": 20
-      },
-      "findings": [
-        {
-          "severity": "high",
-          "title": "7 of 20 posts have no tags",
-          "fix": "Tumblr search and discovery run almost entirely on tags. Use 5-15 per post; the first 5 matter most for search.",
-          "detail": "",
-          "platform": "Tumblr"
-        },
-        {
-          "severity": "low",
-          "title": "8 posts use fewer than 5 tags",
-          "fix": "Add more tags (topic, product type, audience).",
-          "detail": "",
-          "platform": "Tumblr"
-        }
-      ],
-      "top_posts": []
-    },
-    {
-      "platform": "Pinterest",
-      "status": "ok",
-      "note": "",
-      "profile": {},
-      "stats": {
-        "recent_pins_in_feed": 24,
-        "note": "Pinterest RSS shows your latest ~25 pins (no view/save counts). Add an API token later for analytics.",
-        "days_since_last_pin": 3
-      },
-      "findings": [
-        {
-          "severity": "medium",
-          "title": "2 of 24 recent pins have short/empty descriptions",
-          "fix": "Pinterest is a search engine: write 1-2 keyword sentences (\"printable Christmas activity pack for kids\").",
-          "detail": "",
-          "platform": "Pinterest"
-        }
-      ],
-      "top_posts": [
-        {
-          "title": "Traveling Time with AI \u2013 Part 1: The Two Bushes + @dailymotion",
-          "url": "https://www.pinterest.com/pin/1101341283919302734/",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "Print your own Christmas gift wrap and matching gift tags at home. Instant downl",
-          "url": "https://www.pinterest.com/pin/1101341283919237892/",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Learn first signs together. ASL Starter Flash Cards for beginners are $2 during ",
-          "url": "https://www.pinterest.com/pin/1101341283918899621/",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Six lifelike horse prints for a living room, farmhouse or a horse lover's bedroo",
-          "url": "https://www.pinterest.com/pin/1101341283918846473/",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Black Friday through Dec 3: the Volatility Pro Pack, $9.99. Tools to help you re",
-          "url": "https://www.pinterest.com/pin/1101341283918809390/",
-          "date": "2026-11-29"
-        }
-      ]
-    },
-    {
-      "platform": "X",
-      "status": "skipped",
-      "note": "X has no free read access without an API token. Run the manual checklist in this section (add an X_BEARER_TOKEN secret if you ever get API read access).",
-      "profile": {},
-      "stats": {
-        "manual_checklist": [
-          "Settings \u2192 Privacy and safety \u2192 Your posts \u2192 UNcheck 'Mark media you post as having material that may be sensitive'.",
-          "Open your profile in a private/incognito window \u2014 if it shows 'This account doesn't exist' or posts are missing, it's restricted.",
-          "From another account, search `from:<handle>` under Latest \u2014 if nothing shows, you have a search ban.",
-          "Check whether your replies are collapsed under 'Show more replies' on others' posts (reply deboost).",
-          "Check Settings \u2192 Your account \u2192 Account information \u2192 'Country' and 'Protected posts' (should be off)."
-        ]
-      },
-      "findings": [],
-      "top_posts": []
     }
   ]
 }

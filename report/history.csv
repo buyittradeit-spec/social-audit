@@ -27,3 +27,4 @@ date,platform,status,followers,posts_analyzed,avg_metric,findings_high,findings_
 2026-12-09,Tumblr,ok,,20,,1,2
 2026-12-09,Pinterest,ok,,,,0,1
 2026-12-09,X,skipped,,,,0,0
+2026-12-09,YouTube,ok,523,200,95.5,1,7
