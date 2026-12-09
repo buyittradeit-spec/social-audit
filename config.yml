@@ -1,0 +1,33 @@
+# BuyIt Social Audit — edit handles here. Leave a value blank ("") to skip that platform.
+timezone: America/New_York
+
+# Domains counted as "your links" in bios and descriptions
+own_domains: [buyittradeit.com, buyitprintables.com]
+
+sites:
+  - url: https://buyittradeit.com
+    max_pages: 150
+    rules: {kofi: true, share_buttons: true, amazon_links: false}
+  - url: https://buyitprintables.com
+    max_pages: 300
+    rules:
+      kofi: true
+      share_buttons: true
+      amazon_links: true          # your "1-3 Amazon links per tile page" rule
+      amazon_skip_paths: ["/"]    # pages exempt from that rule
+
+# --- Video ---
+youtube:     {handle: "@buyittradeit", max_videos: 200}   # needs YOUTUBE_API_KEY
+twitch:      {login: "buyittradeit"}                       # needs TWITCH_CLIENT_ID / _SECRET
+kick:        {slug: "buyittradeit"}                        # needs KICK_CLIENT_ID / _SECRET
+dailymotion: {username: "buyittradeit"}                    # no key needed
+odysee:      {channel: "@buyittradeit"}                    # no key needed
+
+# --- Social ---
+bluesky:   {handle: "buyittradeit.bsky.social"}            # no key needed
+mastodon:  {instance: "mastodon.social", username: "buyittradeit"}   # no key needed — CHECK the instance
+threads:   {}                                              # needs THREADS_ACCESS_TOKEN
+reddit:    {username: ""}                                  # fill in; needs REDDIT_CLIENT_ID / _SECRET
+tumblr:    {blog: "buyittradeit"}                          # RSS without key; TUMBLR_API_KEY for full stats
+pinterest: {username: "buyittradeit"}                      # public RSS, no key
+x:         {handles: [buyittradeit, buyittradeit2]}        # manual checklist unless X_BEARER_TOKEN
