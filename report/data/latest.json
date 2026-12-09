@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T13:24:51.763203-05:00",
+  "generated": "2026-12-09T13:32:02.607645-05:00",
   "results": [
     {
       "platform": "Site: buyittradeit.com",
@@ -14,28 +14,28 @@
         "sitemap_urls": 21,
         "pages_crawled": 24,
         "avg_words_per_page": 472,
-        "avg_response_s": 0.14
+        "avg_response_s": 0.2
       },
       "findings": [
         {
           "severity": "high",
           "title": "2 of 24 pages with no meta description",
           "fix": "Add a 140-160 char description; it is the snippet people see in Google.",
-          "detail": "e.g. /poster/, /poster/",
+          "detail": "e.g. /poster",
           "platform": "Site: buyittradeit.com"
         },
         {
           "severity": "high",
           "title": "4 of 24 pages with no og:image (bare links when shared)",
           "fix": "Add <meta property=\"og:image\"> (1200x630). Without it, links posted to X, Bluesky, Pinterest, Discord show no picture and get far fewer clicks.",
-          "detail": "e.g. /poster/, /poster/recap, /poster/, /poster/overlay",
+          "detail": "e.g. /poster, /poster/recap, /poster/overlay",
           "platform": "Site: buyittradeit.com"
         },
         {
           "severity": "low",
           "title": "4 of 24 pages missing og:title / og:description",
           "fix": "Add og:title and og:description so share cards have text.",
-          "detail": "e.g. /poster/, /poster/recap, /poster/, /poster/overlay",
+          "detail": "e.g. /poster, /poster/recap, /poster/overlay",
           "platform": "Site: buyittradeit.com"
         },
         {
@@ -56,14 +56,14 @@
           "severity": "low",
           "title": "1 of 24 titles shorter than 20 or longer than 65 chars",
           "fix": "Keep titles 30-60 characters so Google doesn't cut them off.",
-          "detail": "e.g. /rollover/",
+          "detail": "e.g. /rollover",
           "platform": "Site: buyittradeit.com"
         },
         {
           "severity": "low",
           "title": "1 of 24 descriptions shorter than 70 or longer than 170 chars",
           "fix": "Aim for 140-160 characters.",
-          "detail": "e.g. /rollover/",
+          "detail": "e.g. /rollover",
           "platform": "Site: buyittradeit.com"
         },
         {
@@ -77,35 +77,28 @@
           "severity": "low",
           "title": "4 of 24 pages with images missing alt text",
           "fix": "Describe images in alt text \u2014 helps image search and accessibility.",
-          "detail": "e.g. /, /deals, /avatar/, /",
+          "detail": "e.g. /, /deals, /avatar",
           "platform": "Site: buyittradeit.com"
         },
         {
           "severity": "low",
           "title": "4 of 24 pages with affiliate links lacking rel=\"sponsored\" or nofollow",
           "fix": "Add rel=\"sponsored noopener\" to affiliate links; Google asks for it and it protects rankings.",
-          "detail": "e.g. /, /privacy-policy, /chart-reader/, /",
+          "detail": "e.g. /, /privacy-policy, /chart-reader",
           "platform": "Site: buyittradeit.com"
         },
         {
           "severity": "low",
           "title": "7 of 24 pages with no structured data (JSON-LD)",
           "fix": "Add Product / SoftwareApplication JSON-LD so Google can show price and rating rich results.",
-          "detail": "e.g. /app/, /blackjack, /poster/, /poster/recap \u2026",
+          "detail": "e.g. /app, /blackjack, /poster, /poster/recap \u2026",
           "platform": "Site: buyittradeit.com"
         },
         {
           "severity": "medium",
           "title": "4 pages missing the Ko-fi footer (your site rule)",
           "fix": "Add the amber 'Support me on Ko-fi' footer.",
-          "detail": "e.g. /poster/, /poster/recap, /poster/, /poster/overlay",
-          "platform": "Site: buyittradeit.com"
-        },
-        {
-          "severity": "low",
-          "title": "21 pages without share buttons (your site rule)",
-          "fix": "Add the share row (X, Bluesky, Facebook, Threads, Pinterest, Copy link).",
-          "detail": "e.g. /, /deals, /app/, /blackjack \u2026",
+          "detail": "e.g. /poster, /poster/recap, /poster/overlay",
           "platform": "Site: buyittradeit.com"
         },
         {
@@ -126,7 +119,7 @@
           "severity": "medium",
           "title": "1 pages in the sitemap that no other page links to",
           "fix": "Link them from the home page or a section page \u2014 unlinked pages get crawled rarely and rank poorly.",
-          "detail": "e.g. /avatar/",
+          "detail": "e.g. /avatar",
           "platform": "Site: buyittradeit.com"
         }
       ],
@@ -169,78 +162,156 @@
       },
       "stats": {
         "sitemap_urls": 441,
-        "pages_crawled": 300,
-        "avg_words_per_page": 298,
-        "avg_response_s": 0.14
+        "pages_crawled": 600,
+        "avg_words_per_page": 764,
+        "avg_response_s": 0.09
       },
       "findings": [
         {
           "severity": "high",
-          "title": "1 of 300 pages with no og:image (bare links when shared)",
+          "title": "1 of 600 pages with no meta description",
+          "fix": "Add a 140-160 char description; it is the snippet people see in Google.",
+          "detail": "e.g. /critter-crew-app",
+          "platform": "Site: buyitprintables.com"
+        },
+        {
+          "severity": "high",
+          "title": "2 of 600 pages with no og:image (bare links when shared)",
           "fix": "Add <meta property=\"og:image\"> (1200x630). Without it, links posted to X, Bluesky, Pinterest, Discord show no picture and get far fewer clicks.",
-          "detail": "e.g. /critter-crew",
+          "detail": "e.g. /critter-crew, /critter-crew-app",
           "platform": "Site: buyitprintables.com"
         },
         {
           "severity": "low",
-          "title": "1 of 300 pages with zero or multiple <h1>",
+          "title": "1 of 600 pages missing og:title / og:description",
+          "fix": "Add og:title and og:description so share cards have text.",
+          "detail": "e.g. /critter-crew-app",
+          "platform": "Site: buyitprintables.com"
+        },
+        {
+          "severity": "high",
+          "title": "1 of 600 pages set to noindex",
+          "fix": "Remove the noindex meta/header unless you truly want them hidden from Google.",
+          "detail": "e.g. /critter-crew-app",
+          "platform": "Site: buyitprintables.com"
+        },
+        {
+          "severity": "low",
+          "title": "2 of 600 pages with zero or multiple <h1>",
           "fix": "Use exactly one H1 per page with the main keyword.",
-          "detail": "e.g. /ecards",
+          "detail": "e.g. /ecards, /frog-avatar-app",
           "platform": "Site: buyitprintables.com"
         },
         {
           "severity": "low",
-          "title": "5 of 300 thin pages (under 150 words of text)",
+          "title": "3 of 600 descriptions shorter than 70 or longer than 170 chars",
+          "fix": "Aim for 140-160 characters.",
+          "detail": "e.g. /cozy-cabin-set, /baby-feeding-sleep-tracker, /ai-clips",
+          "platform": "Site: buyitprintables.com"
+        },
+        {
+          "severity": "low",
+          "title": "11 of 600 thin pages (under 150 words of text)",
           "fix": "Add a short how-to, FAQ, or use cases. Search engines rank pages that explain what the tool does.",
-          "detail": "e.g. /gig-rush/, /greasy-spoon/, /midnight-fishing/, /orbit-defender/ \u2026",
+          "detail": "e.g. /gig-rush, /greasy-spoon, /midnight-fishing, /orbit-defender \u2026",
           "platform": "Site: buyitprintables.com"
         },
         {
           "severity": "low",
-          "title": "264 of 300 pages with images missing alt text",
+          "title": "294 of 600 pages with images missing alt text",
           "fix": "Describe images in alt text \u2014 helps image search and accessibility.",
           "detail": "e.g. /, /card-maker, /chore-chart-generator, /christmas \u2026",
           "platform": "Site: buyitprintables.com"
         },
         {
           "severity": "low",
-          "title": "295 of 300 pages with affiliate links lacking rel=\"sponsored\" or nofollow",
+          "title": "544 of 600 pages with affiliate links lacking rel=\"sponsored\" or nofollow",
           "fix": "Add rel=\"sponsored noopener\" to affiliate links; Google asks for it and it protects rankings.",
           "detail": "e.g. /, /3d-printables, /brightzy, /budget-finance \u2026",
           "platform": "Site: buyitprintables.com"
         },
         {
           "severity": "low",
-          "title": "290 of 300 pages with no structured data (JSON-LD)",
+          "title": "501 of 600 pages with no structured data (JSON-LD)",
           "fix": "Add Product / SoftwareApplication JSON-LD so Google can show price and rating rich results.",
           "detail": "e.g. /3d-printables, /brightzy, /budget-finance, /business-templates \u2026",
           "platform": "Site: buyitprintables.com"
         },
         {
+          "severity": "medium",
+          "title": "2 pages missing the Ko-fi footer (your site rule)",
+          "fix": "Add the amber 'Support me on Ko-fi' footer.",
+          "detail": "e.g. /terms, /frog-avatar-app",
+          "platform": "Site: buyitprintables.com"
+        },
+        {
           "severity": "low",
-          "title": "300 pages without share buttons (your site rule)",
+          "title": "15 pages without share buttons (your site rule)",
           "fix": "Add the share row (X, Bluesky, Facebook, Threads, Pinterest, Copy link).",
-          "detail": "e.g. /, /3d-printables, /brightzy, /budget-finance \u2026",
+          "detail": "e.g. /gig-rush, /greasy-spoon, /midnight-fishing, /orbit-defender \u2026",
           "platform": "Site: buyitprintables.com"
         },
         {
           "severity": "medium",
-          "title": "38 pages with no Amazon link (your 1-3 per page rule)",
+          "title": "117 pages with no Amazon link (your 1-3 per page rule)",
           "fix": "Add 1-3 relevant Amazon picks using the section's tracking ID.",
           "detail": "e.g. /brightzy, /card-maker, /chore-chart-generator, /christmas \u2026",
+          "platform": "Site: buyitprintables.com"
+        },
+        {
+          "severity": "medium",
+          "title": "159 pages share a duplicate title",
+          "fix": "Give each page its own title so they don't compete with each other.",
+          "detail": "e.g. \"Become an Affiliate | BuyIt Printables\" used 2x",
+          "platform": "Site: buyitprintables.com"
+        },
+        {
+          "severity": "medium",
+          "title": "159 pages share a duplicate meta description",
+          "fix": "Give each page its own meta description so they don't compete with each other.",
+          "detail": "e.g. \"Share BuyIt Printables and earn a commission on every sale you send ou\" used 2x",
+          "platform": "Site: buyitprintables.com"
+        },
+        {
+          "severity": "medium",
+          "title": "5 pages in the sitemap that no other page links to",
+          "fix": "Link them from the home page or a section page \u2014 unlinked pages get crawled rarely and rank poorly.",
+          "detail": "e.g. /christmas-tree-ornaments-printable, /ornaments, /cozy-cabin-set, /realistic-armadillo-desert-set \u2026",
+          "platform": "Site: buyitprintables.com"
+        },
+        {
+          "severity": "high",
+          "title": "1 broken URLs (4xx/5xx)",
+          "fix": "Fix or redirect them; broken links waste crawl budget and lose visitors.",
+          "detail": "e.g. /cdn-cgi/l/email-protection \u2192 404",
           "platform": "Site: buyitprintables.com"
         }
       ],
       "top_posts": [
         {
+          "title": "/terms",
+          "url": "https://buyitprintables.com/terms",
+          "inbound_links": 599
+        },
+        {
+          "title": "/privacy",
+          "url": "https://buyitprintables.com/privacy",
+          "inbound_links": 599
+        },
+        {
           "title": "/",
           "url": "https://buyitprintables.com/",
-          "inbound_links": 292
+          "inbound_links": 583
+        },
+        {
+          "title": "/3d-printables",
+          "url": "https://buyitprintables.com/3d-printables",
+          "inbound_links": 566
         },
         {
           "title": "/christmas",
           "url": "https://buyitprintables.com/christmas",
-          "inbound_links": 285
+          "inbound_links": 566
         }
       ]
     },
@@ -273,12 +344,97 @@
     },
     {
       "platform": "Dailymotion",
-      "status": "error",
-      "note": "Can't find object user for `id' parameter",
-      "profile": {},
-      "stats": {},
-      "findings": [],
-      "top_posts": []
+      "status": "ok",
+      "note": "",
+      "profile": {
+        "screenname": "buyittradeit",
+        "followers_total": 4,
+        "videos_total": 52,
+        "views_total": 14,
+        "url": "https://www.dailymotion.com/buyit_pzd38"
+      },
+      "stats": {
+        "posts_analyzed": 52,
+        "avg_views": 0.3,
+        "median_views": 0.0,
+        "total_views": 14,
+        "posts_per_week": 6.5,
+        "days_since_last_post": 3,
+        "zero_views_posts": 39,
+        "avg_views_with_link": 0.3,
+        "avg_views_no_link": 0.2,
+        "best_weekday": "Sun (avg 0.7)",
+        "best_hour_local": "22:00 (avg 1.0)"
+      },
+      "findings": [
+        {
+          "severity": "low",
+          "title": "No website on the Dailymotion profile",
+          "fix": "Set your website to buyittradeit.com or buyitprintables.com.",
+          "detail": "",
+          "platform": "Dailymotion"
+        },
+        {
+          "severity": "medium",
+          "title": "52 of 52 videos have no tags",
+          "fix": "Dailymotion search leans on tags \u2014 add 5-10 per video.",
+          "detail": "e.g. Traveling Time with AI \u2013 Part 1: The Two Bushes; Tradingview; Chart Reader: Is This Chart Bullish or Bearish? Free AI Tool",
+          "platform": "Dailymotion"
+        },
+        {
+          "severity": "medium",
+          "title": "16 of 52 videos have little or no description",
+          "fix": "Add 2-3 sentences describing the tool plus the link to it.",
+          "detail": "e.g. Tradingview; Turn Your Stream Into Shorts Free with BuyitStreams; We Voted Out the Wrong Kid - Clanker Imposter",
+          "platform": "Dailymotion"
+        },
+        {
+          "severity": "medium",
+          "title": "21 of 52 tool ad videos don't link to your sites",
+          "fix": "These are ads \u2014 every description should link straight to the tool's page.",
+          "detail": "",
+          "platform": "Dailymotion"
+        },
+        {
+          "severity": "high",
+          "title": "75% of posts got 0 views",
+          "fix": "Posts are not being shown to anyone. Check for labels/flags on the account, and test posts without links, with an image, at a different time of day.",
+          "detail": "",
+          "platform": "Dailymotion"
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "Dragons climax",
+          "url": "https://www.dailymotion.com/video/xbl4jm2",
+          "views": 2,
+          "date": "2026-10-10"
+        },
+        {
+          "title": "Traveling Time with AI \u2013 Part 1: The Two Bushes",
+          "url": "https://www.dailymotion.com/video/xc2wg1a",
+          "views": 1,
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Trader Volatility Toolkit Pro",
+          "url": "https://www.dailymotion.com/video/xbyhqjq",
+          "views": 1,
+          "date": "2026-11-20"
+        },
+        {
+          "title": "IB Levels Calculator for NQ & ES Futures (Free)",
+          "url": "https://www.dailymotion.com/video/xbxmkyu",
+          "views": 1,
+          "date": "2026-11-17"
+        },
+        {
+          "title": "White noise maker",
+          "url": "https://www.dailymotion.com/video/xbwelji",
+          "views": 1,
+          "date": "2026-11-13"
+        }
+      ]
     },
     {
       "platform": "Odysee",
@@ -373,9 +529,9 @@
           "platform": "Bluesky"
         },
         {
-          "severity": "high",
-          "title": "76% of posts got 0 engagement",
-          "fix": "Posts are not being shown to anyone. Check for labels/flags on the account, and test posts without links, with an image, at a different time of day.",
+          "severity": "medium",
+          "title": "76% of posts got 0 engagement (small audience: 67 followers)",
+          "fix": "Not a penalty \u2014 just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, post at your best hour (below), and follow/engage with people who post about the same topics.",
           "detail": "",
           "platform": "Bluesky"
         }
@@ -462,9 +618,9 @@
           "platform": "Mastodon"
         },
         {
-          "severity": "high",
-          "title": "81% of posts got 0 engagement",
-          "fix": "Posts are not being shown to anyone. Check for labels/flags on the account, and test posts without links, with an image, at a different time of day.",
+          "severity": "medium",
+          "title": "81% of posts got 0 engagement (small audience: 3 followers)",
+          "fix": "Not a penalty \u2014 just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, post at your best hour (below), and follow/engage with people who post about the same topics.",
           "detail": "",
           "platform": "Mastodon"
         }
