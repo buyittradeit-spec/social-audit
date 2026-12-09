@@ -109,7 +109,7 @@ def parse_dt(value) -> datetime | None:
 
 
 def analyze_posts(res: Result, posts: list[dict], metric: str, label: str, *,
-                  url_key: str = "url", title_key: str = "title") -> None:
+                  url_key: str = "url", title_key: str = "title", followers: int | None = None) -> None:
     """Generic performance analysis.
 
     Each post dict should carry: created (datetime), <metric> (number),
@@ -157,7 +157,11 @@ def analyze_posts(res: Result, posts: list[dict], metric: str, label: str, *,
                 "Keep a steady rhythm; a gap this long resets momentum.")
 
     zero_share = res.stats["zero_" + label + "_posts"] / len(posts)
-    if len(posts) >= 10 and zero_share >= 0.4:
+    if len(posts) >= 10 and zero_share >= 0.4 and followers is not None and followers < 200:
+        res.add("medium", f"{zero_share:.0%} of posts got 0 {label} (small audience: {followers} followers)",
+                "Not a penalty — just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, "
+                "post at your best hour (below), and follow/engage with people who post about the same topics.")
+    elif len(posts) >= 10 and zero_share >= 0.4:
         res.add("high", f"{zero_share:.0%} of posts got 0 {label}",
                 "Posts are not being shown to anyone. Check for labels/flags on the account, "
                 "and test posts without links, with an image, at a different time of day.")

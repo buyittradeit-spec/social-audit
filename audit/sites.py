@@ -114,6 +114,22 @@ def audit_site(cfg: dict) -> Result:
             if link not in seen:
                 queue.append(link)
 
+    # Share buttons are often injected by a shared .js file: check those scripts once.
+    script_has_share: dict[str, bool] = {}
+    for p in pages.values():
+        if p["share"]:
+            continue
+        for src in p["scripts"]:
+            if src not in script_has_share:
+                try:
+                    sr = get(s, src)
+                    script_has_share[src] = sr.status_code == 200 and any(m in sr.text.lower() for m in SHARE_MARKERS + ("intent/compose", "share"))
+                except Exception:
+                    script_has_share[src] = False
+            if script_has_share[src]:
+                p["share"] = True
+                break
+
     res.stats["pages_crawled"] = len(pages)
     if blocked:
         res.add("high", f"{blocked} pages blocked by Cloudflare bot protection",
@@ -129,7 +145,8 @@ def audit_site(cfg: dict) -> Result:
         return [u for u, p in pages.items() if p.get(key)]
 
     def ex(urls, n=4):
-        return ", ".join(urlparse(u).path or "/" for u in urls[:n]) + (" …" if len(urls) > n else "")
+        paths = list(dict.fromkeys((urlparse(u).path or "/").rstrip("/") or "/" for u in urls))
+        return ", ".join(paths[:n]) + (" …" if len(paths) > n else "")
 
     checks = [
         ("no_title", "high", "pages with no <title>", "Every page needs a unique title (50-60 chars) with the tool/product name first."),
@@ -270,5 +287,8 @@ def _check_page(url: str, html: str, headers, elapsed: float, bare: str) -> dict
         "amazon_untagged": amazon_untagged, "aff_no_rel": aff_no_rel,
         "kofi": "ko-fi.com" in lower, "share": any(m in lower for m in SHARE_MARKERS),
         "amazon": has_amazon,
+        "scripts": list(dict.fromkeys(
+            urljoin(url, t["src"]) for t in BeautifulSoup(html, "html.parser").find_all("script", src=True)
+            if urlparse(urljoin(url, t["src"])).netloc.lower().removeprefix("www.") == bare))[:10],
         "_internal_links": list(dict.fromkeys(internal)),
     }

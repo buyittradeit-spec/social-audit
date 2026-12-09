@@ -9,7 +9,7 @@ sites:
     max_pages: 150
     rules: {kofi: true, share_buttons: true, amazon_links: false}
   - url: https://buyitprintables.com
-    max_pages: 300
+    max_pages: 600
     rules:
       kofi: true
       share_buttons: true
@@ -20,7 +20,7 @@ sites:
 youtube:     {handle: "@buyittradeit", max_videos: 200}   # needs YOUTUBE_API_KEY
 twitch:      {login: "buyittradeit"}                       # needs TWITCH_CLIENT_ID / _SECRET
 kick:        {slug: "buyittradeit"}                        # needs KICK_CLIENT_ID / _SECRET
-dailymotion: {username: "buyittradeit"}                    # no key needed
+dailymotion: {username: "buyit_pzd38"}                     # account username (display name is buyittradeit)
 odysee:      {channel: "@buyittradeit"}                    # no key needed
 
 # --- Social ---

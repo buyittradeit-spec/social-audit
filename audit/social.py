@@ -80,7 +80,7 @@ def bluesky(cfg: dict, own: list[str]) -> Result:
                 "Your page is missing og:image (see the Site section) or the card was attached before it loaded.")
     if no_alt:
         res.add("low", f"{no_alt} images posted without alt text", "Add alt text — Bluesky users and feeds favor it.")
-    analyze_posts(res, posts, "engagement", "engagement")
+    analyze_posts(res, posts, "engagement", "engagement", followers=p.get("followersCount"))
     return res
 
 
@@ -160,7 +160,7 @@ def mastodon(cfg: dict, own: list[str]) -> Result:
                 "Mastodon has no algorithm — hashtags are how strangers find you. Use 2-4 per post.")
     if no_lang and no_lang / n > 0.3:
         res.add("low", f"{no_lang} posts have no language set", "Set posting language to English so language-filtered feeds include you.")
-    analyze_posts(res, posts, "engagement", "engagement")
+    analyze_posts(res, posts, "engagement", "engagement", followers=a.get("followers_count"))
     return res
 
 
