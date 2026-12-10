@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T21:40:01.992118-05:00",
+  "generated": "2026-12-09T22:22:22.777200-05:00",
   "results": [
     {
       "platform": "Site: buyittradeit.com",
@@ -14,7 +14,7 @@
         "sitemap_urls": 21,
         "pages_crawled": 24,
         "avg_words_per_page": 470,
-        "avg_response_s": 0.13
+        "avg_response_s": 0.14
       },
       "findings": [
         {
@@ -128,6 +128,7 @@
       "stats": {
         "sitemap_urls": 441,
         "pages_crawled": 600,
+        "closed_store_links": 553,
         "avg_words_per_page": 771,
         "avg_response_s": 0.05
       },
@@ -155,7 +156,7 @@
         },
         {
           "severity": "low",
-          "title": "544 of 600 pages with affiliate links lacking rel=\"sponsored\" or nofollow",
+          "title": "551 of 600 pages with affiliate links lacking rel=\"sponsored\" or nofollow",
           "fix": "Add rel=\"sponsored noopener\" to affiliate links; Google asks for it and it protects rankings.",
           "detail": "e.g. /, /3d-printables, /brightzy, /budget-finance \u2026",
           "platform": "Site: buyitprintables.com"
@@ -182,6 +183,13 @@
           "platform": "Site: buyitprintables.com"
         },
         {
+          "severity": "high",
+          "title": "521 pages still link to the closed store (553 links)",
+          "fix": "Re-point buy buttons to Payhip and remove store cross-links before the store shuts down.",
+          "detail": "e.g. /, /3d-printables, /brightzy, /budget-finance \u2026",
+          "platform": "Site: buyitprintables.com"
+        },
+        {
           "severity": "medium",
           "title": "159 pages share a duplicate title",
           "fix": "Give each page its own title so they don't compete with each other.",
@@ -199,7 +207,7 @@
           "severity": "medium",
           "title": "5 pages in the sitemap that no other page links to",
           "fix": "Link them from the home page or a section page \u2014 unlinked pages get crawled rarely and rank poorly.",
-          "detail": "e.g. /realistic-armadillo-desert-set, /cozy-cabin-set, /ornaments, /christmas-tree-ornaments-printable \u2026",
+          "detail": "e.g. /cozy-cabin-set, /christmas-tree-ornaments-printable, /create-pencil-print, /ornaments \u2026",
           "platform": "Site: buyitprintables.com"
         }
       ],

@@ -70,3 +70,17 @@ date,platform,status,followers,posts_analyzed,avg_metric,findings_high,findings_
 2026-12-09,Tumblr,ok,,20,,0,1
 2026-12-09,Pinterest,ok,,,,0,1
 2026-12-09,X,skipped,,,,0,0
+2026-12-09,Site: buyittradeit.com,ok,,,470,2,10
+2026-12-09,Site: buyitprintables.com,ok,,,771,1,11
+2026-12-09,YouTube,ok,523,200,95.5,1,8
+2026-12-09,Twitch,skipped,,,,0,0
+2026-12-09,Kick,skipped,,,,0,0
+2026-12-09,Dailymotion,ok,4,52,0.3,1,5
+2026-12-09,Odysee,ok,,2,,0,3
+2026-12-09,Bluesky,ok,67,179,0.3,0,5
+2026-12-09,Mastodon,ok,3,27,0.3,0,4
+2026-12-09,Threads,skipped,,,,0,0
+2026-12-09,Reddit,skipped,,,,0,0
+2026-12-09,Tumblr,ok,,20,,0,1
+2026-12-09,Pinterest,ok,,,,0,1
+2026-12-09,X,skipped,,,,0,0
