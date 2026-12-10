@@ -90,7 +90,7 @@ def audit_site(cfg: dict) -> Result:
         if url in seen:
             continue
         seen.add(url)
-        if urlparse(url).path.lower().endswith(SKIP_EXT):
+        if urlparse(url).path.lower().endswith(SKIP_EXT) or "/cdn-cgi/" in url:
             continue
         try:
             t0 = time.time()
