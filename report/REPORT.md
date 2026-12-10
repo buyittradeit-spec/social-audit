@@ -1,14 +1,14 @@
-# Social & Site Audit — Dec 09, 2026 08:36 PM EST
+# Social & Site Audit — Dec 09, 2026 09:40 PM EST
 
-**6 high · 21 medium · 21 low** priority fixes found across 9 platforms.
+**4 high · 20 medium · 20 low** priority fixes found across 9 platforms.
 
 ## Overview
 
 | Platform | Status | Followers | Posts checked | Avg per post | Top issue |
 |---|---|---|---|---|---|
-| Site: buyittradeit.com | ✅ |  | 24 |  | 🔴 2 of 24 pages with no meta description |
-| Site: buyitprintables.com | ✅ |  | 600 |  | 🔴 1 of 600 pages set to noindex |
-| YouTube | ✅ | 523 | 200 | 95.5 views | 🔴 1 video(s) marked Made for Kids |
+| Site: buyittradeit.com | ✅ |  | 24 |  | 🔴 1 of 24 pages with no og:image (bare links when shared) |
+| Site: buyitprintables.com | ✅ |  | 600 |  | 🟠 21 pages with no Amazon link (your 1-3 per page rule) |
+| YouTube | ✅ | 523 | 200 | 95.5 views | 🔴 1 video(s) marked Made for Kids that don't look like kids content |
 | Twitch | ⏭️ skipped |  |  |  |  |
 | Kick | ⏭️ skipped |  |  |  |  |
 | Dailymotion | ✅ | 4 | 52 | 0.3 views | 🔴 75% of posts got 0 views |
@@ -23,33 +23,33 @@
 
 ## Fix these first
 
-1. 🔴 **Site: buyittradeit.com — 2 of 24 pages with no meta description**  
-   ↳ Add a 140-160 char description; it is the snippet people see in Google.  
-   _e.g. /poster_
-2. 🔴 **Site: buyittradeit.com — 4 of 24 pages with no og:image (bare links when shared)**  
+1. 🔴 **Site: buyittradeit.com — 1 of 24 pages with no og:image (bare links when shared)**  
    ↳ Add <meta property="og:image"> (1200x630). Without it, links posted to X, Bluesky, Pinterest, Discord show no picture and get far fewer clicks.  
-   _e.g. /poster, /poster/recap, /poster/overlay_
-3. 🔴 **Site: buyittradeit.com — 1 of 24 pages set to noindex**  
+   _e.g. /poster/overlay_
+2. 🔴 **Site: buyittradeit.com — 1 of 24 pages set to noindex**  
    ↳ Remove the noindex meta/header unless you truly want them hidden from Google.  
    _e.g. /poster/overlay_
-4. 🔴 **Site: buyitprintables.com — 1 of 600 pages set to noindex**  
-   ↳ Remove the noindex meta/header unless you truly want them hidden from Google.  
-   _e.g. /critter-crew-app_
-5. 🔴 **YouTube — 1 video(s) marked Made for Kids**  
-   ↳ Studio → Content → select → Edit → Audience → 'No, it's not made for kids'. These get almost no recommendations.  
+3. 🔴 **YouTube — 1 video(s) marked Made for Kids that don't look like kids content**  
+   ↳ If it isn't for kids: Studio → Content → select → Edit → Audience → 'No, it's not made for kids'. If it is, add a word from its title to kids_ok_keywords in config.yml.  
    _e.g. buyittradeit  Live Stream_
-6. 🔴 **Dailymotion — 75% of posts got 0 views**  
+4. 🔴 **Dailymotion — 75% of posts got 0 views**  
    ↳ Posts are not being shown to anyone. Check for labels/flags on the account, and test posts without links, with an image, at a different time of day.
-7. 🟠 **Site: buyitprintables.com — 2 pages missing the Ko-fi footer (your site rule)**  
+5. 🟠 **Site: buyittradeit.com — 1 pages missing the Ko-fi footer (your site rule)**  
    ↳ Add the amber 'Support me on Ko-fi' footer.  
-   _e.g. /terms, /frog-avatar-app_
-8. 🟠 **Site: buyitprintables.com — 41 pages with no Amazon link (your 1-3 per page rule)**  
+   _e.g. /poster/overlay_
+6. 🟠 **Site: buyitprintables.com — 21 pages with no Amazon link (your 1-3 per page rule)**  
    ↳ Add 1-3 relevant Amazon picks using the section's tracking ID.  
    _e.g. /brightzy, /christmas, /coloring-books, /coloring-page-maker …_
-9. 🟠 **YouTube — 167 of 200 videos have no tags**  
+7. 🟠 **Site: buyitprintables.com — 159 pages share a duplicate title**  
+   ↳ Give each page its own title so they don't compete with each other.  
+   _e.g. "Become an Affiliate | BuyIt Printables" used 2x_
+8. 🟠 **Site: buyitprintables.com — 159 pages share a duplicate meta description**  
+   ↳ Give each page its own meta description so they don't compete with each other.  
+   _e.g. "Share BuyIt Printables and earn a commission on every sale you send ou" used 2x_
+9. 🟠 **YouTube — 154 of 200 videos have no tags**  
    ↳ Add 5-10 tags: topic, ticker/market, 'futures trading', tool name.  
-   _e.g. Will $NVDA hold up $QQQ $SOXL #NQ_F $TSLA $SPCX; Bitcoin: The Weekend Reversal — Capitulation or Re; Music charts and chill_
-10. 🟠 **YouTube — 118 of 200 videos have short descriptions (<200 chars)**  
+   _e.g. Will $NVDA hold up $QQQ $SOXL #NQ_F $TSLA $SPCX; Bitcoin: The Weekend Reversal — Capitulation or Re; $DOGE Fading This Weekend? My Kraken Position_
+10. 🟠 **YouTube — 117 of 200 videos have short descriptions (<200 chars)**  
    ↳ First 2 lines = keyword summary; then links, chapters, and hashtags. YouTube search reads descriptions.  
    _e.g. #NQ_F #ES_F with DJ  FROGGY; Free ai clips; #NQ_F #ES_F_
 11. 🟠 **Dailymotion — 52 of 52 videos have no tags**  
@@ -77,16 +77,15 @@
 
 **Profile:** home_title: BUYITTRADEIT — Free Futures & Day Trading Tools · home_description: Free futures & day trading tools: volatility calculator, gap fill odds, macro data, eval pacing tracker and paper trading. Built from 20 years trading ES & NQ. · home_og_image: https://buyittradeit.com/og-image.png
 
-**Stats:** sitemap urls: 21 · pages crawled: 24 · avg words per page: 469 · avg response s: 0.2
+**Stats:** sitemap urls: 21 · pages crawled: 24 · avg words per page: 470 · avg response s: 0.13
 
-- 🔴 **2 of 24 pages with no meta description** — Add a 140-160 char description; it is the snippet people see in Google. _(e.g. /poster)_
-- 🔴 **4 of 24 pages with no og:image (bare links when shared)** — Add <meta property="og:image"> (1200x630). Without it, links posted to X, Bluesky, Pinterest, Discord show no picture and get far fewer clicks. _(e.g. /poster, /poster/recap, /poster/overlay)_
+- 🔴 **1 of 24 pages with no og:image (bare links when shared)** — Add <meta property="og:image"> (1200x630). Without it, links posted to X, Bluesky, Pinterest, Discord show no picture and get far fewer clicks. _(e.g. /poster/overlay)_
 - 🔴 **1 of 24 pages set to noindex** — Remove the noindex meta/header unless you truly want them hidden from Google. _(e.g. /poster/overlay)_
-- 🟠 **4 pages missing the Ko-fi footer (your site rule)** — Add the amber 'Support me on Ko-fi' footer. _(e.g. /poster, /poster/recap, /poster/overlay)_
+- 🟠 **1 pages missing the Ko-fi footer (your site rule)** — Add the amber 'Support me on Ko-fi' footer. _(e.g. /poster/overlay)_
 - 🟠 **4 pages share a duplicate title** — Give each page its own title so they don't compete with each other. _(e.g. "BUYITTRADEIT — Free Futures & Day Trading Tools" used 2x)_
-- 🟠 **2 pages share a duplicate meta description** — Give each page its own meta description so they don't compete with each other. _(e.g. "Free futures & day trading tools: volatility calculator, gap fill odds" used 2x)_
-- 🟡 **4 of 24 pages missing og:title / og:description** — Add og:title and og:description so share cards have text. _(e.g. /poster, /poster/recap, /poster/overlay)_
-- 🟡 **2 of 24 pages missing twitter:card** — Add <meta name="twitter:card" content="summary_large_image"> for big preview cards on X. _(e.g. /poster/recap, /poster/overlay)_
+- 🟠 **4 pages share a duplicate meta description** — Give each page its own meta description so they don't compete with each other. _(e.g. "Free futures & day trading tools: volatility calculator, gap fill odds" used 2x)_
+- 🟡 **1 of 24 pages missing og:title / og:description** — Add og:title and og:description so share cards have text. _(e.g. /poster/overlay)_
+- 🟡 **1 of 24 pages missing twitter:card** — Add <meta name="twitter:card" content="summary_large_image"> for big preview cards on X. _(e.g. /poster/overlay)_
 - 🟡 **1 of 24 thin pages (under 150 words of text)** — Add a short how-to, FAQ, or use cases. Search engines rank pages that explain what the tool does. _(e.g. /blackjack)_
 - 🟡 **3 of 24 pages with affiliate links lacking rel="sponsored" or nofollow** — Add rel="sponsored noopener" to affiliate links; Google asks for it and it protects rankings. _(e.g. /, /chart-reader)_
 - 🟡 **7 of 24 pages with no structured data (JSON-LD)** — Add Product / SoftwareApplication JSON-LD so Google can show price and rating rich results. _(e.g. /app, /blackjack, /poster, /poster/recap …)_
@@ -105,17 +104,14 @@
 
 **Profile:** home_title: BuyIt Printables — browser software, tools, games & printables · home_description: Low-cost software that runs in your browser: video editor, games, trading, business and automotive tools, AI makers, plus printables, planners and a free 3D… · home_og_image: https://buyitprintables.com/img/og/home.jpg
 
-**Stats:** sitemap urls: 441 · pages crawled: 600 · avg words per page: 770 · avg response s: 0.05
+**Stats:** sitemap urls: 441 · pages crawled: 600 · avg words per page: 771 · avg response s: 0.05
 
-- 🔴 **1 of 600 pages set to noindex** — Remove the noindex meta/header unless you truly want them hidden from Google. _(e.g. /critter-crew-app)_
-- 🟠 **2 pages missing the Ko-fi footer (your site rule)** — Add the amber 'Support me on Ko-fi' footer. _(e.g. /terms, /frog-avatar-app)_
-- 🟠 **41 pages with no Amazon link (your 1-3 per page rule)** — Add 1-3 relevant Amazon picks using the section's tracking ID. _(e.g. /brightzy, /christmas, /coloring-books, /coloring-page-maker …)_
+- 🟠 **21 pages with no Amazon link (your 1-3 per page rule)** — Add 1-3 relevant Amazon picks using the section's tracking ID. _(e.g. /brightzy, /christmas, /coloring-books, /coloring-page-maker …)_
 - 🟠 **159 pages share a duplicate title** — Give each page its own title so they don't compete with each other. _(e.g. "Become an Affiliate | BuyIt Printables" used 2x)_
 - 🟠 **159 pages share a duplicate meta description** — Give each page its own meta description so they don't compete with each other. _(e.g. "Share BuyIt Printables and earn a commission on every sale you send ou" used 2x)_
-- 🟠 **5 pages in the sitemap that no other page links to** — Link them from the home page or a section page — unlinked pages get crawled rarely and rank poorly. _(e.g. /christmas-tree-ornaments-printable, /cozy-cabin-set, /ornaments, /create-pencil-print …)_
-- 🟡 **1 of 600 pages with zero or multiple <h1>** — Use exactly one H1 per page with the main keyword. _(e.g. /frog-avatar-app)_
+- 🟠 **5 pages in the sitemap that no other page links to** — Link them from the home page or a section page — unlinked pages get crawled rarely and rank poorly. _(e.g. /realistic-armadillo-desert-set, /cozy-cabin-set, /ornaments, /christmas-tree-ornaments-printable …)_
 - 🟡 **3 of 600 descriptions shorter than 70 or longer than 170 chars** — Aim for 140-160 characters. _(e.g. /cozy-cabin-set, /baby-feeding-sleep-tracker, /ai-clips)_
-- 🟡 **8 of 600 thin pages (under 150 words of text)** — Add a short how-to, FAQ, or use cases. Search engines rank pages that explain what the tool does. _(e.g. /gig-rush, /midnight-fishing, /orbit-defender, /putt-party …)_
+- 🟡 **2 of 600 thin pages (under 150 words of text)** — Add a short how-to, FAQ, or use cases. Search engines rank pages that explain what the tool does. _(e.g. /orbit-defender, /strike-night)_
 - 🟡 **49 of 600 pages with images missing alt text** — Describe images in alt text — helps image search and accessibility. _(e.g. /, /card-maker, /chore-chart-generator, /christmas …)_
 - 🟡 **544 of 600 pages with affiliate links lacking rel="sponsored" or nofollow** — Add rel="sponsored noopener" to affiliate links; Google asks for it and it protects rankings. _(e.g. /, /3d-printables, /brightzy, /budget-finance …)_
 - 🟡 **501 of 600 pages with no structured data (JSON-LD)** — Add Product / SoftwareApplication JSON-LD so Google can show price and rating rich results. _(e.g. /3d-printables, /brightzy, /budget-finance, /business-templates …)_
@@ -135,14 +131,15 @@
 
 **Profile:** title: buyittradeit  · subscribers: 523 · total_views: 22541 · videos: 264 · country: US
 
-**Stats:** avg views shorts: 199.4 · avg views long: 26.2 · posts analyzed: 200 · avg views: 95.5 · median views: 8.0 · total views: 19094 · posts per week: 2.9 · days since last post: 0 · zero views posts: 17 · breakout posts: 53 · avg views with link: 135.3 · avg views no link: 45.8 · avg views hashtags: 227.5 · avg views no hashtags: 69.4 · best weekday: Wed (avg 293.0) · best hour local: 12:00 (avg 792.3)
+**Stats:** avg views shorts: 199.4 · avg views long: 26.2 · posts analyzed: 200 · avg views: 95.5 · median views: 8.0 · total views: 19094 · posts per week: 2.9 · days since last post: 0 · zero views posts: 17 · breakout posts: 53 · avg views with link: 135.3 · avg views no link: 45.8 · avg views hashtags: 286.9 · avg views no hashtags: 38.3 · best weekday: Wed (avg 293.0) · best hour local: 12:00 (avg 792.3)
 
-- 🔴 **1 video(s) marked Made for Kids** — Studio → Content → select → Edit → Audience → 'No, it's not made for kids'. These get almost no recommendations. _(e.g. buyittradeit  Live Stream)_
-- 🟠 **167 of 200 videos have no tags** — Add 5-10 tags: topic, ticker/market, 'futures trading', tool name. _(e.g. Will $NVDA hold up $QQQ $SOXL #NQ_F $TSLA $SPCX; Bitcoin: The Weekend Reversal — Capitulation or Re; Music charts and chill)_
-- 🟠 **118 of 200 videos have short descriptions (<200 chars)** — First 2 lines = keyword summary; then links, chapters, and hashtags. YouTube search reads descriptions. _(e.g. #NQ_F #ES_F with DJ  FROGGY; Free ai clips; #NQ_F #ES_F)_
+- 🔴 **1 video(s) marked Made for Kids that don't look like kids content** — If it isn't for kids: Studio → Content → select → Edit → Audience → 'No, it's not made for kids'. If it is, add a word from its title to kids_ok_keywords in config.yml. _(e.g. buyittradeit  Live Stream)_
+- 🟠 **154 of 200 videos have no tags** — Add 5-10 tags: topic, ticker/market, 'futures trading', tool name. _(e.g. Will $NVDA hold up $QQQ $SOXL #NQ_F $TSLA $SPCX; Bitcoin: The Weekend Reversal — Capitulation or Re; $DOGE Fading This Weekend? My Kraken Position)_
+- 🟠 **117 of 200 videos have short descriptions (<200 chars)** — First 2 lines = keyword summary; then links, chapters, and hashtags. YouTube search reads descriptions. _(e.g. #NQ_F #ES_F with DJ  FROGGY; Free ai clips; #NQ_F #ES_F)_
 - 🟠 **99 of 200 videos don't link to your sites** — Put buyittradeit.com / buyitprintables.com (and the relevant affiliate link) in the first 2 lines of every description. _(e.g. Traveling Time with AI – Part 1: The Two Bushes; Trader Volatility Toolkit Pro; $DOGE Fading This Weekend? My Kraken Position)_
 - 🟡 **No channel trailer for new visitors** — Set a 30-60s trailer so non-subscribers see what the channel is about.
 - 🟡 **77 titles are under 20 or over 70 characters** — Aim for 40-60 chars with the hook/keyword first. _(e.g. ai clips scifi; IB Levels; Free ai clips)_
+- 🔵 **2 kids video(s) marked Made for Kids on purpose** — Fine as-is. Kids videos don't hurt your other videos, but they get no comments, notifications or end screens.
 - 🔵 **Shorts average more views (199 vs 26)** — Lean into Shorts for reach; use the other format to convert viewers.
 
 <details><summary>Top performers</summary>
@@ -197,7 +194,7 @@ _skipped: Add KICK_CLIENT_ID / KICK_CLIENT_SECRET secrets (kick.com → Settings
 
 ## Bluesky
 
-**Profile:** handle: buyittradeit.bsky.social · followers: 67 · following: 93 · posts: 195
+**Profile:** handle: buyittradeit.bsky.social · followers: 67 · following: 93 · posts: 198
 
 **Stats:** posts analyzed: 179 · avg engagement: 0.3 · median engagement: 0.0 · total engagement: 58 · posts per week: 2.4 · days since last post: 0 · zero engagement posts: 136 · avg engagement with link: 0.4 · avg engagement no link: 0.3 · avg engagement hashtags: 0.5 · avg engagement no hashtags: 0.2 · best weekday: Fri (avg 0.5) · best hour local: 08:00 (avg 1.4)
 
