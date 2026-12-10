@@ -50,6 +50,9 @@ def _sitemap_urls(s, base: str, robots_txt: str) -> list[str]:
     return out
 
 
+RETIRED: tuple = ()
+
+
 def audit_site(cfg: dict) -> Result:
     base = cfg["url"].rstrip("/")
     host = urlparse(base).netloc.lower()
@@ -58,6 +61,8 @@ def audit_site(cfg: dict) -> Result:
     rules = cfg.get("rules", {}) or {}
     max_pages = int(cfg.get("max_pages", 200))
     s = session()
+    global RETIRED
+    RETIRED = tuple(d.lower() for d in cfg.get("retired_domains", []))
 
     # robots + sitemap
     robots = ""
@@ -196,6 +201,14 @@ def audit_site(cfg: dict) -> Result:
             res.add("medium", f"{len(miss)} pages with no Amazon link (your 1-3 per page rule)",
                     "Add 1-3 relevant Amazon picks using the section's tracking ID.", "e.g. " + ex(miss))
 
+    dead = {u: p["retired"] for u, p in pages.items() if p.get("retired")}
+    if dead:
+        n_links = sum(len(v) for v in dead.values())
+        res.add("high", f"{len(dead)} pages still link to the closed store ({n_links} links)",
+                "Re-point buy buttons to Payhip and remove store cross-links before the store shuts down.",
+                "e.g. " + ex(list(dead)))
+        res.stats["closed_store_links"] = n_links
+
     # duplicates
     for key, label in (("title", "title"), ("desc", "meta description")):
         c = Counter(p[key] for p in pages.values() if p.get(key))
@@ -245,12 +258,15 @@ def _check_page(url: str, html: str, headers, elapsed: float, bare: str) -> dict
     lower = html.lower()
 
     internal, amazon_untagged, aff_no_rel, has_amazon = [], False, False, False
+    retired_hits = []
     for a in soup.find_all("a", href=True):
         href = urljoin(url, a["href"].strip())
         p = urlparse(href)
         if p.scheme not in ("http", "https"):
             continue
         h = p.netloc.lower().removeprefix("www.")
+        if any(r in h for r in RETIRED):
+            retired_hits.append(href)
         if h == bare:
             internal.append(_norm(href))
             continue
@@ -287,6 +303,7 @@ def _check_page(url: str, html: str, headers, elapsed: float, bare: str) -> dict
         "amazon_untagged": amazon_untagged, "aff_no_rel": aff_no_rel,
         "kofi": "ko-fi.com" in lower, "share": any(m in lower for m in SHARE_MARKERS),
         "amazon": has_amazon,
+        "retired": retired_hits,
         "scripts": list(dict.fromkeys(
             urljoin(url, t["src"]) for t in BeautifulSoup(html, "html.parser").find_all("script", src=True)
             if urlparse(urljoin(url, t["src"])).netloc.lower().removeprefix("www.") == bare))[:10],
