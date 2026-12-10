@@ -99,10 +99,16 @@ def youtube(cfg: dict, own: list[str]) -> Result:
         return "e.g. " + "; ".join(x[:50] for x in lst[:3])
 
     n = max(len(posts), 1)
-    if kids:
-        res.add("high", f"{len(kids)} video(s) marked Made for Kids",
-                "Studio → Content → select → Edit → Audience → 'No, it's not made for kids'. These get almost no recommendations.",
-                eg(kids))
+    ok_words = [w.lower() for w in cfg.get("kids_ok_keywords", [])]
+    intended = [t for t in kids if any(w in t.lower() for w in ok_words)]
+    check = [t for t in kids if t not in intended]
+    if check:
+        res.add("high", f"{len(check)} video(s) marked Made for Kids that don't look like kids content",
+                "If it isn't for kids: Studio → Content → select → Edit → Audience → 'No, it's not made for kids'. "
+                "If it is, add a word from its title to kids_ok_keywords in config.yml.", eg(check))
+    if intended:
+        res.add("info", f"{len(intended)} kids video(s) marked Made for Kids on purpose",
+                "Fine as-is. Kids videos don't hurt your other videos, but they get no comments, notifications or end screens.")
     if no_tags:
         res.add("medium" if len(no_tags) / n > 0.3 else "low", f"{len(no_tags)} of {n} videos have no tags",
                 "Add 5-10 tags: topic, ticker/market, 'futures trading', tool name.", eg(no_tags))
