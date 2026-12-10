@@ -1,6 +1,6 @@
-# Social & Site Audit — Dec 09, 2026 08:32 PM EST
+# Social & Site Audit — Dec 09, 2026 08:36 PM EST
 
-**7 high · 21 medium · 21 low** priority fixes found across 9 platforms.
+**6 high · 21 medium · 21 low** priority fixes found across 9 platforms.
 
 ## Overview
 
@@ -35,17 +35,17 @@
 4. 🔴 **Site: buyitprintables.com — 1 of 600 pages set to noindex**  
    ↳ Remove the noindex meta/header unless you truly want them hidden from Google.  
    _e.g. /critter-crew-app_
-5. 🔴 **Site: buyitprintables.com — 1 broken URLs (4xx/5xx)**  
-   ↳ Fix or redirect them; broken links waste crawl budget and lose visitors.  
-   _e.g. /cdn-cgi/l/email-protection → 404_
-6. 🔴 **YouTube — 1 video(s) marked Made for Kids**  
+5. 🔴 **YouTube — 1 video(s) marked Made for Kids**  
    ↳ Studio → Content → select → Edit → Audience → 'No, it's not made for kids'. These get almost no recommendations.  
    _e.g. buyittradeit  Live Stream_
-7. 🔴 **Dailymotion — 75% of posts got 0 views**  
+6. 🔴 **Dailymotion — 75% of posts got 0 views**  
    ↳ Posts are not being shown to anyone. Check for labels/flags on the account, and test posts without links, with an image, at a different time of day.
-8. 🟠 **Site: buyitprintables.com — 2 pages missing the Ko-fi footer (your site rule)**  
+7. 🟠 **Site: buyitprintables.com — 2 pages missing the Ko-fi footer (your site rule)**  
    ↳ Add the amber 'Support me on Ko-fi' footer.  
    _e.g. /terms, /frog-avatar-app_
+8. 🟠 **Site: buyitprintables.com — 41 pages with no Amazon link (your 1-3 per page rule)**  
+   ↳ Add 1-3 relevant Amazon picks using the section's tracking ID.  
+   _e.g. /brightzy, /christmas, /coloring-books, /coloring-page-maker …_
 9. 🟠 **YouTube — 167 of 200 videos have no tags**  
    ↳ Add 5-10 tags: topic, ticker/market, 'futures trading', tool name.  
    _e.g. Will $NVDA hold up $QQQ $SOXL #NQ_F $TSLA $SPCX; Bitcoin: The Weekend Reversal — Capitulation or Re; Music charts and chill_
@@ -77,7 +77,7 @@
 
 **Profile:** home_title: BUYITTRADEIT — Free Futures & Day Trading Tools · home_description: Free futures & day trading tools: volatility calculator, gap fill odds, macro data, eval pacing tracker and paper trading. Built from 20 years trading ES & NQ. · home_og_image: https://buyittradeit.com/og-image.png
 
-**Stats:** sitemap urls: 21 · pages crawled: 24 · avg words per page: 469 · avg response s: 0.19
+**Stats:** sitemap urls: 21 · pages crawled: 24 · avg words per page: 469 · avg response s: 0.2
 
 - 🔴 **2 of 24 pages with no meta description** — Add a 140-160 char description; it is the snippet people see in Google. _(e.g. /poster)_
 - 🔴 **4 of 24 pages with no og:image (bare links when shared)** — Add <meta property="og:image"> (1200x630). Without it, links posted to X, Bluesky, Pinterest, Discord show no picture and get far fewer clicks. _(e.g. /poster, /poster/recap, /poster/overlay)_
@@ -105,15 +105,14 @@
 
 **Profile:** home_title: BuyIt Printables — browser software, tools, games & printables · home_description: Low-cost software that runs in your browser: video editor, games, trading, business and automotive tools, AI makers, plus printables, planners and a free 3D… · home_og_image: https://buyitprintables.com/img/og/home.jpg
 
-**Stats:** sitemap urls: 441 · pages crawled: 600 · avg words per page: 770 · avg response s: 0.08
+**Stats:** sitemap urls: 441 · pages crawled: 600 · avg words per page: 770 · avg response s: 0.05
 
 - 🔴 **1 of 600 pages set to noindex** — Remove the noindex meta/header unless you truly want them hidden from Google. _(e.g. /critter-crew-app)_
-- 🔴 **1 broken URLs (4xx/5xx)** — Fix or redirect them; broken links waste crawl budget and lose visitors. _(e.g. /cdn-cgi/l/email-protection → 404)_
 - 🟠 **2 pages missing the Ko-fi footer (your site rule)** — Add the amber 'Support me on Ko-fi' footer. _(e.g. /terms, /frog-avatar-app)_
 - 🟠 **41 pages with no Amazon link (your 1-3 per page rule)** — Add 1-3 relevant Amazon picks using the section's tracking ID. _(e.g. /brightzy, /christmas, /coloring-books, /coloring-page-maker …)_
 - 🟠 **159 pages share a duplicate title** — Give each page its own title so they don't compete with each other. _(e.g. "Become an Affiliate | BuyIt Printables" used 2x)_
 - 🟠 **159 pages share a duplicate meta description** — Give each page its own meta description so they don't compete with each other. _(e.g. "Share BuyIt Printables and earn a commission on every sale you send ou" used 2x)_
-- 🟠 **5 pages in the sitemap that no other page links to** — Link them from the home page or a section page — unlinked pages get crawled rarely and rank poorly. _(e.g. /realistic-armadillo-desert-set, /ornaments, /create-pencil-print, /christmas-tree-ornaments-printable …)_
+- 🟠 **5 pages in the sitemap that no other page links to** — Link them from the home page or a section page — unlinked pages get crawled rarely and rank poorly. _(e.g. /christmas-tree-ornaments-printable, /cozy-cabin-set, /ornaments, /create-pencil-print …)_
 - 🟡 **1 of 600 pages with zero or multiple <h1>** — Use exactly one H1 per page with the main keyword. _(e.g. /frog-avatar-app)_
 - 🟡 **3 of 600 descriptions shorter than 70 or longer than 170 chars** — Aim for 140-160 characters. _(e.g. /cozy-cabin-set, /baby-feeding-sleep-tracker, /ai-clips)_
 - 🟡 **8 of 600 thin pages (under 150 words of text)** — Add a short how-to, FAQ, or use cases. Search engines rank pages that explain what the tool does. _(e.g. /gig-rush, /midnight-fishing, /orbit-defender, /putt-party …)_

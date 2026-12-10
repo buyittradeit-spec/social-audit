@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T20:32:37.301390-05:00",
+  "generated": "2026-12-09T20:36:53.189119-05:00",
   "results": [
     {
       "platform": "Site: buyittradeit.com",
@@ -14,7 +14,7 @@
         "sitemap_urls": 21,
         "pages_crawled": 24,
         "avg_words_per_page": 469,
-        "avg_response_s": 0.19
+        "avg_response_s": 0.2
       },
       "findings": [
         {
@@ -136,7 +136,7 @@
         "sitemap_urls": 441,
         "pages_crawled": 600,
         "avg_words_per_page": 770,
-        "avg_response_s": 0.08
+        "avg_response_s": 0.05
       },
       "findings": [
         {
@@ -227,14 +227,7 @@
           "severity": "medium",
           "title": "5 pages in the sitemap that no other page links to",
           "fix": "Link them from the home page or a section page \u2014 unlinked pages get crawled rarely and rank poorly.",
-          "detail": "e.g. /realistic-armadillo-desert-set, /ornaments, /create-pencil-print, /christmas-tree-ornaments-printable \u2026",
-          "platform": "Site: buyitprintables.com"
-        },
-        {
-          "severity": "high",
-          "title": "1 broken URLs (4xx/5xx)",
-          "fix": "Fix or redirect them; broken links waste crawl budget and lose visitors.",
-          "detail": "e.g. /cdn-cgi/l/email-protection \u2192 404",
+          "detail": "e.g. /christmas-tree-ornaments-printable, /cozy-cabin-set, /ornaments, /create-pencil-print \u2026",
           "platform": "Site: buyitprintables.com"
         }
       ],
