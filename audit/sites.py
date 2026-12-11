@@ -204,8 +204,9 @@ def audit_site(cfg: dict) -> Result:
     dead = {u: p["retired"] for u, p in pages.items() if p.get("retired")}
     if dead:
         n_links = sum(len(v) for v in dead.values())
-        res.add("high", f"{len(dead)} pages still link to the closed store ({n_links} links)",
-                "Re-point buy buttons to Payhip and remove store cross-links before the store shuts down.",
+        res.add("high", f"{len(dead)} pages still use the closed store ({n_links} links or images)",
+                "Re-point buy buttons to Payhip/TpT, move store-hosted images into the site, and remove store "
+                "cross-links before the store shuts down.",
                 "e.g. " + ex(list(dead)))
         res.stats["closed_store_links"] = n_links
 
@@ -278,6 +279,11 @@ def _check_page(url: str, html: str, headers, elapsed: float, bare: str) -> dict
             rel = " ".join(a.get("rel", [])).lower()
             if "sponsored" not in rel and "nofollow" not in rel:
                 aff_no_rel = True
+
+    for im in soup.find_all(["img", "source"]):
+        src = " ".join(filter(None, [im.get("src"), im.get("srcset")]))
+        if any(r in src.lower() for r in RETIRED):
+            retired_hits.append(src.split()[0])
 
     for s in soup(["script", "style", "noscript"]):
         s.decompose()

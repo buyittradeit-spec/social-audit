@@ -8,7 +8,7 @@ sites:
   - url: https://buyittradeit.com
     max_pages: 150
     rules: {kofi: true, share_buttons: true, amazon_links: false}
-    retired_domains: [store.buyitprintables.com, myshopify.com]
+    retired_domains: [store.buyitprintables.com, myshopify.com, cdn.shopify.com]
   - url: https://buyitprintables.com
     max_pages: 600
     rules:
@@ -16,7 +16,7 @@ sites:
       share_buttons: true
       amazon_links: true          # your "1-3 Amazon links per tile page" rule
       amazon_skip_paths: ["/"]    # pages exempt from that rule
-    retired_domains: [store.buyitprintables.com, myshopify.com]   # Shopify is closing: flag any links left
+    retired_domains: [store.buyitprintables.com, myshopify.com, cdn.shopify.com]   # Shopify is closing: flag any links left
 
 # --- Video ---
 youtube:                                                  # needs YOUTUBE_API_KEY
