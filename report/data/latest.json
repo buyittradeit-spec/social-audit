@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T22:22:22.777200-05:00",
+  "generated": "2026-12-11T18:11:57.705452-05:00",
   "results": [
     {
       "platform": "Site: buyittradeit.com",
@@ -14,7 +14,7 @@
         "sitemap_urls": 21,
         "pages_crawled": 24,
         "avg_words_per_page": 470,
-        "avg_response_s": 0.14
+        "avg_response_s": 0.03
       },
       "findings": [
         {
@@ -128,9 +128,9 @@
       "stats": {
         "sitemap_urls": 441,
         "pages_crawled": 600,
-        "closed_store_links": 553,
+        "closed_store_links": 520,
         "avg_words_per_page": 771,
-        "avg_response_s": 0.05
+        "avg_response_s": 0.09
       },
       "findings": [
         {
@@ -156,7 +156,7 @@
         },
         {
           "severity": "low",
-          "title": "551 of 600 pages with affiliate links lacking rel=\"sponsored\" or nofollow",
+          "title": "554 of 600 pages with affiliate links lacking rel=\"sponsored\" or nofollow",
           "fix": "Add rel=\"sponsored noopener\" to affiliate links; Google asks for it and it protects rankings.",
           "detail": "e.g. /, /3d-printables, /brightzy, /budget-finance \u2026",
           "platform": "Site: buyitprintables.com"
@@ -184,8 +184,8 @@
         },
         {
           "severity": "high",
-          "title": "521 pages still link to the closed store (553 links)",
-          "fix": "Re-point buy buttons to Payhip and remove store cross-links before the store shuts down.",
+          "title": "510 pages still use the closed store (520 links or images)",
+          "fix": "Re-point buy buttons to Payhip/TpT, move store-hosted images into the site, and remove store cross-links before the store shuts down.",
           "detail": "e.g. /, /3d-printables, /brightzy, /budget-finance \u2026",
           "platform": "Site: buyitprintables.com"
         },
@@ -207,7 +207,7 @@
           "severity": "medium",
           "title": "5 pages in the sitemap that no other page links to",
           "fix": "Link them from the home page or a section page \u2014 unlinked pages get crawled rarely and rank poorly.",
-          "detail": "e.g. /cozy-cabin-set, /christmas-tree-ornaments-printable, /create-pencil-print, /ornaments \u2026",
+          "detail": "e.g. /ornaments, /cozy-cabin-set, /create-pencil-print, /realistic-armadillo-desert-set \u2026",
           "platform": "Site: buyitprintables.com"
         }
       ],
@@ -246,8 +246,8 @@
       "profile": {
         "title": "buyittradeit ",
         "subscribers": 523,
-        "total_views": 22541,
-        "videos": 264,
+        "total_views": 22563,
+        "videos": 265,
         "country": "US"
       },
       "stats": {
@@ -256,17 +256,17 @@
         "posts_analyzed": 200,
         "avg_views": 95.5,
         "median_views": 8.0,
-        "total_views": 19094,
+        "total_views": 19099,
         "posts_per_week": 2.9,
-        "days_since_last_post": 0,
+        "days_since_last_post": 1,
         "zero_views_posts": 17,
         "breakout_posts": 53,
-        "avg_views_with_link": 135.3,
+        "avg_views_with_link": 135.4,
         "avg_views_no_link": 45.8,
-        "avg_views_hashtags": 286.9,
+        "avg_views_hashtags": 287.0,
         "avg_views_no_hashtags": 38.3,
-        "best_weekday": "Wed (avg 293.0)",
-        "best_hour_local": "12:00 (avg 792.3)"
+        "best_weekday": "Wed (avg 293.1)",
+        "best_hour_local": "12:00 (avg 713.3)"
       },
       "findings": [
         {
@@ -294,12 +294,12 @@
           "severity": "medium",
           "title": "154 of 200 videos have no tags",
           "fix": "Add 5-10 tags: topic, ticker/market, 'futures trading', tool name.",
-          "detail": "e.g. Will $NVDA hold up $QQQ $SOXL #NQ_F $TSLA $SPCX; Bitcoin: The Weekend Reversal \u2014 Capitulation or Re; $DOGE Fading This Weekend? My Kraken Position",
+          "detail": "e.g. Al Bielek; Will $NVDA hold up $QQQ $SOXL #NQ_F $TSLA $SPCX; Bitcoin: The Weekend Reversal \u2014 Capitulation or Re",
           "platform": "YouTube"
         },
         {
           "severity": "medium",
-          "title": "117 of 200 videos have short descriptions (<200 chars)",
+          "title": "116 of 200 videos have short descriptions (<200 chars)",
           "fix": "First 2 lines = keyword summary; then links, chapters, and hashtags. YouTube search reads descriptions.",
           "detail": "e.g. #NQ_F #ES_F with DJ  FROGGY; Free ai clips; #NQ_F #ES_F",
           "platform": "YouTube"
@@ -308,14 +308,14 @@
           "severity": "medium",
           "title": "99 of 200 videos don't link to your sites",
           "fix": "Put buyittradeit.com / buyitprintables.com (and the relevant affiliate link) in the first 2 lines of every description.",
-          "detail": "e.g. Traveling Time with AI \u2013 Part 1: The Two Bushes; Trader Volatility Toolkit Pro; $DOGE Fading This Weekend? My Kraken Position",
+          "detail": "e.g. Al Bielek; Traveling Time with AI \u2013 Part 1: The Two Bushes; Trader Volatility Toolkit Pro",
           "platform": "YouTube"
         },
         {
           "severity": "low",
           "title": "77 titles are under 20 or over 70 characters",
           "fix": "Aim for 40-60 chars with the hook/keyword first.",
-          "detail": "e.g. ai clips scifi; IB Levels; Free ai clips",
+          "detail": "e.g. Al Bielek; ai clips scifi; IB Levels",
           "platform": "YouTube"
         },
         {
@@ -394,7 +394,7 @@
         "median_views": 0.0,
         "total_views": 14,
         "posts_per_week": 6.5,
-        "days_since_last_post": 3,
+        "days_since_last_post": 5,
         "zero_views_posts": 39,
         "avg_views_with_link": 0.3,
         "avg_views_no_link": 0.2,
@@ -515,18 +515,18 @@
       "note": "",
       "profile": {
         "handle": "buyittradeit.bsky.social",
-        "followers": 67,
-        "following": 93,
-        "posts": 198
+        "followers": 69,
+        "following": 95,
+        "posts": 202
       },
       "stats": {
-        "posts_analyzed": 179,
+        "posts_analyzed": 182,
         "avg_engagement": 0.3,
         "median_engagement": 0.0,
-        "total_engagement": 58,
-        "posts_per_week": 2.4,
+        "total_engagement": 59,
+        "posts_per_week": 2.5,
         "days_since_last_post": 0,
-        "zero_engagement_posts": 136,
+        "zero_engagement_posts": 138,
         "avg_engagement_with_link": 0.4,
         "avg_engagement_no_link": 0.3,
         "avg_engagement_hashtags": 0.5,
@@ -565,7 +565,7 @@
         },
         {
           "severity": "medium",
-          "title": "76% of posts got 0 engagement (small audience: 67 followers)",
+          "title": "76% of posts got 0 engagement (small audience: 69 followers)",
           "fix": "Not a penalty \u2014 just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, post at your best hour (below), and follow/engage with people who post about the same topics.",
           "detail": "",
           "platform": "Bluesky"
@@ -611,23 +611,23 @@
       "profile": {
         "acct": "@buyittradeit@mastodon.social",
         "followers": 3,
-        "following": 18,
-        "posts": 34,
+        "following": 19,
+        "posts": 38,
         "bot": false
       },
       "stats": {
-        "posts_analyzed": 27,
+        "posts_analyzed": 30,
         "avg_engagement": 0.3,
         "median_engagement": 0.0,
-        "total_engagement": 7,
-        "posts_per_week": 9.9,
+        "total_engagement": 8,
+        "posts_per_week": 10.0,
         "days_since_last_post": 0,
-        "zero_engagement_posts": 22,
-        "avg_engagement_with_link": 0.4,
+        "zero_engagement_posts": 24,
+        "avg_engagement_with_link": 0.3,
         "avg_engagement_no_link": 0.2,
         "avg_engagement_hashtags": 0.3,
         "avg_engagement_no_hashtags": 0.1,
-        "best_weekday": "Thu (avg 0.8)",
+        "best_weekday": "Thu (avg 0.6)",
         "best_hour_local": "18:00 (avg 1.0)"
       },
       "findings": [
@@ -654,7 +654,7 @@
         },
         {
           "severity": "medium",
-          "title": "81% of posts got 0 engagement (small audience: 3 followers)",
+          "title": "80% of posts got 0 engagement (small audience: 3 followers)",
           "fix": "Not a penalty \u2014 just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, post at your best hour (below), and follow/engage with people who post about the same topics.",
           "detail": "",
           "platform": "Mastodon"
@@ -666,6 +666,12 @@
           "url": "https://mastodon.social/@buyittradeit/117645765454387939",
           "engagement": 3,
           "date": "2026-11-19"
+        },
+        {
+          "title": "Before taking a trade on ES, NQ, SPY, QQQ, BTC, or natural gas, I pull up the Expected Move Calculat",
+          "url": "https://mastodon.social/@buyittradeit/117769981340701646",
+          "engagement": 1,
+          "date": "2026-12-11"
         },
         {
           "title": "Nasdaq futures (NQ) expected moves, mapped out. Anchor 26,895.50. One standard deviation today is \u00b15",
@@ -682,12 +688,6 @@
         {
           "title": "Kraken is giving away \u20ac500,000 to one winner in its Holiday Deposit Sweepstakes (Nov 20 \u2013 Jan 7). En",
           "url": "https://mastodon.social/@buyittradeit/117650127244989148",
-          "engagement": 1,
-          "date": "2026-11-20"
-        },
-        {
-          "title": "A free seasonality heatmap for the S&amp;P 500 and the Nasdaq-100. You can also drop in a CSV from Y",
-          "url": "https://mastodon.social/@buyittradeit/117649421978814625",
           "engagement": 1,
           "date": "2026-11-20"
         }
@@ -723,7 +723,7 @@
       "findings": [
         {
           "severity": "low",
-          "title": "8 posts use fewer than 5 tags",
+          "title": "7 posts use fewer than 5 tags",
           "fix": "Add more tags (topic, product type, audience).",
           "detail": "",
           "platform": "Tumblr"
@@ -739,7 +739,7 @@
       "stats": {
         "recent_pins_in_feed": 24,
         "note": "Pinterest RSS shows your latest ~25 pins (no view/save counts). Add an API token later for analytics.",
-        "days_since_last_pin": 3
+        "days_since_last_pin": 0
       },
       "findings": [
         {
@@ -751,6 +751,16 @@
         }
       ],
       "top_posts": [
+        {
+          "title": "Check daily, weekly, and monthly 1 and 2 sigma expected move levels from VIX, VX",
+          "url": "https://www.pinterest.com/pin/1101341283919692109/",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Looking for a fun way to help kids build reading skills at home? Scan the QR cod",
+          "url": "https://www.pinterest.com/pin/1101341283919672961/",
+          "date": "2026-12-11"
+        },
         {
           "title": "Traveling Time with AI \u2013 Part 1: The Two Bushes + @dailymotion",
           "url": "https://www.pinterest.com/pin/1101341283919302734/",
@@ -765,16 +775,6 @@
           "title": "Learn first signs together. ASL Starter Flash Cards for beginners are $2 during ",
           "url": "https://www.pinterest.com/pin/1101341283918899621/",
           "date": "2026-12-01"
-        },
-        {
-          "title": "Six lifelike horse prints for a living room, farmhouse or a horse lover's bedroo",
-          "url": "https://www.pinterest.com/pin/1101341283918846473/",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Black Friday through Dec 3: the Volatility Pro Pack, $9.99. Tools to help you re",
-          "url": "https://www.pinterest.com/pin/1101341283918809390/",
-          "date": "2026-11-29"
         }
       ]
     },

@@ -1,4 +1,4 @@
-# Social & Site Audit — Dec 09, 2026 10:22 PM EST
+# Social & Site Audit — Dec 11, 2026 06:11 PM EST
 
 **5 high · 20 medium · 20 low** priority fixes found across 9 platforms.
 
@@ -7,17 +7,17 @@
 | Platform | Status | Followers | Posts checked | Avg per post | Top issue |
 |---|---|---|---|---|---|
 | Site: buyittradeit.com | ✅ |  | 24 |  | 🔴 1 of 24 pages with no og:image (bare links when shared) |
-| Site: buyitprintables.com | ✅ |  | 600 |  | 🔴 521 pages still link to the closed store (553 links) |
+| Site: buyitprintables.com | ✅ |  | 600 |  | 🔴 510 pages still use the closed store (520 links or images) |
 | YouTube | ✅ | 523 | 200 | 95.5 views | 🔴 1 video(s) marked Made for Kids that don't look like kids content |
 | Twitch | ⏭️ skipped |  |  |  |  |
 | Kick | ⏭️ skipped |  |  |  |  |
 | Dailymotion | ✅ | 4 | 52 | 0.3 views | 🔴 75% of posts got 0 views |
 | Odysee | ✅ |  | 2 |  | 🟠 No channel tags on Odysee |
-| Bluesky | ✅ | 67 | 179 | 0.3 engagement | 🟠 13 link posts show a card with no image |
-| Mastodon | ✅ | 3 | 27 | 0.3 engagement | 🟠 4 posts marked sensitive/CW |
+| Bluesky | ✅ | 69 | 182 | 0.3 engagement | 🟠 13 link posts show a card with no image |
+| Mastodon | ✅ | 3 | 30 | 0.3 engagement | 🟠 4 posts marked sensitive/CW |
 | Threads | ⏭️ skipped |  |  |  |  |
 | Reddit | ⏭️ skipped |  |  |  |  |
-| Tumblr | ✅ |  | 20 |  | 🟡 8 posts use fewer than 5 tags |
+| Tumblr | ✅ |  | 20 |  | 🟡 7 posts use fewer than 5 tags |
 | Pinterest | ✅ |  |  |  | 🟠 2 of 24 recent pins have short/empty descriptions |
 | X | ⏭️ skipped |  |  |  |  |
 
@@ -29,8 +29,8 @@
 2. 🔴 **Site: buyittradeit.com — 1 of 24 pages set to noindex**  
    ↳ Remove the noindex meta/header unless you truly want them hidden from Google.  
    _e.g. /poster/overlay_
-3. 🔴 **Site: buyitprintables.com — 521 pages still link to the closed store (553 links)**  
-   ↳ Re-point buy buttons to Payhip and remove store cross-links before the store shuts down.  
+3. 🔴 **Site: buyitprintables.com — 510 pages still use the closed store (520 links or images)**  
+   ↳ Re-point buy buttons to Payhip/TpT, move store-hosted images into the site, and remove store cross-links before the store shuts down.  
    _e.g. /, /3d-printables, /brightzy, /budget-finance …_
 4. 🔴 **YouTube — 1 video(s) marked Made for Kids that don't look like kids content**  
    ↳ If it isn't for kids: Studio → Content → select → Edit → Audience → 'No, it's not made for kids'. If it is, add a word from its title to kids_ok_keywords in config.yml.  
@@ -48,8 +48,8 @@
    _e.g. "Become an Affiliate | BuyIt Printables" used 2x_
 9. 🟠 **YouTube — 154 of 200 videos have no tags**  
    ↳ Add 5-10 tags: topic, ticker/market, 'futures trading', tool name.  
-   _e.g. Will $NVDA hold up $QQQ $SOXL #NQ_F $TSLA $SPCX; Bitcoin: The Weekend Reversal — Capitulation or Re; $DOGE Fading This Weekend? My Kraken Position_
-10. 🟠 **YouTube — 117 of 200 videos have short descriptions (<200 chars)**  
+   _e.g. Al Bielek; Will $NVDA hold up $QQQ $SOXL #NQ_F $TSLA $SPCX; Bitcoin: The Weekend Reversal — Capitulation or Re_
+10. 🟠 **YouTube — 116 of 200 videos have short descriptions (<200 chars)**  
    ↳ First 2 lines = keyword summary; then links, chapters, and hashtags. YouTube search reads descriptions.  
    _e.g. #NQ_F #ES_F with DJ  FROGGY; Free ai clips; #NQ_F #ES_F_
 11. 🟠 **Dailymotion — 52 of 52 videos have no tags**  
@@ -62,13 +62,13 @@
    ↳ Add tags (trading, futures, stocks, livestream) — Odysee discovery is tag-driven.
 14. 🟠 **Bluesky — 13 link posts show a card with no image**  
    ↳ Your page is missing og:image (see the Site section) or the card was attached before it loaded.
-15. 🟠 **Bluesky — 76% of posts got 0 engagement (small audience: 67 followers)**  
+15. 🟠 **Bluesky — 76% of posts got 0 engagement (small audience: 69 followers)**  
    ↳ Not a penalty — just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, post at your best hour (below), and follow/engage with people who post about the same topics.
 16. 🟠 **Mastodon — 4 posts marked sensitive/CW**  
    ↳ Drop the content warning on normal posts; it hides them behind a click.
 17. 🟠 **Mastodon — 1 images without alt text**  
    ↳ Mastodon culture strongly favors alt text; many users won't boost images without it.
-18. 🟠 **Mastodon — 81% of posts got 0 engagement (small audience: 3 followers)**  
+18. 🟠 **Mastodon — 80% of posts got 0 engagement (small audience: 3 followers)**  
    ↳ Not a penalty — just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, post at your best hour (below), and follow/engage with people who post about the same topics.
 19. 🟠 **Pinterest — 2 of 24 recent pins have short/empty descriptions**  
    ↳ Pinterest is a search engine: write 1-2 keyword sentences ("printable Christmas activity pack for kids").
@@ -77,7 +77,7 @@
 
 **Profile:** home_title: BUYITTRADEIT — Free Futures & Day Trading Tools · home_description: Free futures & day trading tools: volatility calculator, gap fill odds, macro data, eval pacing tracker and paper trading. Built from 20 years trading ES & NQ. · home_og_image: https://buyittradeit.com/og-image.png
 
-**Stats:** sitemap urls: 21 · pages crawled: 24 · avg words per page: 470 · avg response s: 0.14
+**Stats:** sitemap urls: 21 · pages crawled: 24 · avg words per page: 470 · avg response s: 0.03
 
 - 🔴 **1 of 24 pages with no og:image (bare links when shared)** — Add <meta property="og:image"> (1200x630). Without it, links posted to X, Bluesky, Pinterest, Discord show no picture and get far fewer clicks. _(e.g. /poster/overlay)_
 - 🔴 **1 of 24 pages set to noindex** — Remove the noindex meta/header unless you truly want them hidden from Google. _(e.g. /poster/overlay)_
@@ -104,17 +104,17 @@
 
 **Profile:** home_title: BuyIt Printables — browser software, tools, games & printables · home_description: Low-cost software that runs in your browser: video editor, games, trading, business and automotive tools, AI makers, plus printables, planners and a free 3D… · home_og_image: https://buyitprintables.com/img/og/home.jpg
 
-**Stats:** sitemap urls: 441 · pages crawled: 600 · closed store links: 553 · avg words per page: 771 · avg response s: 0.05
+**Stats:** sitemap urls: 441 · pages crawled: 600 · closed store links: 520 · avg words per page: 771 · avg response s: 0.09
 
-- 🔴 **521 pages still link to the closed store (553 links)** — Re-point buy buttons to Payhip and remove store cross-links before the store shuts down. _(e.g. /, /3d-printables, /brightzy, /budget-finance …)_
+- 🔴 **510 pages still use the closed store (520 links or images)** — Re-point buy buttons to Payhip/TpT, move store-hosted images into the site, and remove store cross-links before the store shuts down. _(e.g. /, /3d-printables, /brightzy, /budget-finance …)_
 - 🟠 **21 pages with no Amazon link (your 1-3 per page rule)** — Add 1-3 relevant Amazon picks using the section's tracking ID. _(e.g. /brightzy, /christmas, /coloring-books, /coloring-page-maker …)_
 - 🟠 **159 pages share a duplicate title** — Give each page its own title so they don't compete with each other. _(e.g. "Become an Affiliate | BuyIt Printables" used 2x)_
 - 🟠 **159 pages share a duplicate meta description** — Give each page its own meta description so they don't compete with each other. _(e.g. "Share BuyIt Printables and earn a commission on every sale you send ou" used 2x)_
-- 🟠 **5 pages in the sitemap that no other page links to** — Link them from the home page or a section page — unlinked pages get crawled rarely and rank poorly. _(e.g. /cozy-cabin-set, /christmas-tree-ornaments-printable, /create-pencil-print, /ornaments …)_
+- 🟠 **5 pages in the sitemap that no other page links to** — Link them from the home page or a section page — unlinked pages get crawled rarely and rank poorly. _(e.g. /ornaments, /cozy-cabin-set, /create-pencil-print, /realistic-armadillo-desert-set …)_
 - 🟡 **3 of 600 descriptions shorter than 70 or longer than 170 chars** — Aim for 140-160 characters. _(e.g. /cozy-cabin-set, /baby-feeding-sleep-tracker, /ai-clips)_
 - 🟡 **2 of 600 thin pages (under 150 words of text)** — Add a short how-to, FAQ, or use cases. Search engines rank pages that explain what the tool does. _(e.g. /orbit-defender, /strike-night)_
 - 🟡 **49 of 600 pages with images missing alt text** — Describe images in alt text — helps image search and accessibility. _(e.g. /, /card-maker, /chore-chart-generator, /christmas …)_
-- 🟡 **551 of 600 pages with affiliate links lacking rel="sponsored" or nofollow** — Add rel="sponsored noopener" to affiliate links; Google asks for it and it protects rankings. _(e.g. /, /3d-printables, /brightzy, /budget-finance …)_
+- 🟡 **554 of 600 pages with affiliate links lacking rel="sponsored" or nofollow** — Add rel="sponsored noopener" to affiliate links; Google asks for it and it protects rankings. _(e.g. /, /3d-printables, /brightzy, /budget-finance …)_
 - 🟡 **501 of 600 pages with no structured data (JSON-LD)** — Add Product / SoftwareApplication JSON-LD so Google can show price and rating rich results. _(e.g. /3d-printables, /brightzy, /budget-finance, /business-templates …)_
 - 🟡 **15 pages without share buttons (your site rule)** — Add the share row (X, Bluesky, Facebook, Threads, Pinterest, Copy link). _(e.g. /gig-rush, /greasy-spoon, /midnight-fishing, /orbit-defender …)_
 
@@ -130,16 +130,16 @@
 
 ## YouTube
 
-**Profile:** title: buyittradeit  · subscribers: 523 · total_views: 22541 · videos: 264 · country: US
+**Profile:** title: buyittradeit  · subscribers: 523 · total_views: 22563 · videos: 265 · country: US
 
-**Stats:** avg views shorts: 199.4 · avg views long: 26.2 · posts analyzed: 200 · avg views: 95.5 · median views: 8.0 · total views: 19094 · posts per week: 2.9 · days since last post: 0 · zero views posts: 17 · breakout posts: 53 · avg views with link: 135.3 · avg views no link: 45.8 · avg views hashtags: 286.9 · avg views no hashtags: 38.3 · best weekday: Wed (avg 293.0) · best hour local: 12:00 (avg 792.3)
+**Stats:** avg views shorts: 199.4 · avg views long: 26.2 · posts analyzed: 200 · avg views: 95.5 · median views: 8.0 · total views: 19099 · posts per week: 2.9 · days since last post: 1 · zero views posts: 17 · breakout posts: 53 · avg views with link: 135.4 · avg views no link: 45.8 · avg views hashtags: 287.0 · avg views no hashtags: 38.3 · best weekday: Wed (avg 293.1) · best hour local: 12:00 (avg 713.3)
 
 - 🔴 **1 video(s) marked Made for Kids that don't look like kids content** — If it isn't for kids: Studio → Content → select → Edit → Audience → 'No, it's not made for kids'. If it is, add a word from its title to kids_ok_keywords in config.yml. _(e.g. buyittradeit  Live Stream)_
-- 🟠 **154 of 200 videos have no tags** — Add 5-10 tags: topic, ticker/market, 'futures trading', tool name. _(e.g. Will $NVDA hold up $QQQ $SOXL #NQ_F $TSLA $SPCX; Bitcoin: The Weekend Reversal — Capitulation or Re; $DOGE Fading This Weekend? My Kraken Position)_
-- 🟠 **117 of 200 videos have short descriptions (<200 chars)** — First 2 lines = keyword summary; then links, chapters, and hashtags. YouTube search reads descriptions. _(e.g. #NQ_F #ES_F with DJ  FROGGY; Free ai clips; #NQ_F #ES_F)_
-- 🟠 **99 of 200 videos don't link to your sites** — Put buyittradeit.com / buyitprintables.com (and the relevant affiliate link) in the first 2 lines of every description. _(e.g. Traveling Time with AI – Part 1: The Two Bushes; Trader Volatility Toolkit Pro; $DOGE Fading This Weekend? My Kraken Position)_
+- 🟠 **154 of 200 videos have no tags** — Add 5-10 tags: topic, ticker/market, 'futures trading', tool name. _(e.g. Al Bielek; Will $NVDA hold up $QQQ $SOXL #NQ_F $TSLA $SPCX; Bitcoin: The Weekend Reversal — Capitulation or Re)_
+- 🟠 **116 of 200 videos have short descriptions (<200 chars)** — First 2 lines = keyword summary; then links, chapters, and hashtags. YouTube search reads descriptions. _(e.g. #NQ_F #ES_F with DJ  FROGGY; Free ai clips; #NQ_F #ES_F)_
+- 🟠 **99 of 200 videos don't link to your sites** — Put buyittradeit.com / buyitprintables.com (and the relevant affiliate link) in the first 2 lines of every description. _(e.g. Al Bielek; Traveling Time with AI – Part 1: The Two Bushes; Trader Volatility Toolkit Pro)_
 - 🟡 **No channel trailer for new visitors** — Set a 30-60s trailer so non-subscribers see what the channel is about.
-- 🟡 **77 titles are under 20 or over 70 characters** — Aim for 40-60 chars with the hook/keyword first. _(e.g. ai clips scifi; IB Levels; Free ai clips)_
+- 🟡 **77 titles are under 20 or over 70 characters** — Aim for 40-60 chars with the hook/keyword first. _(e.g. Al Bielek; ai clips scifi; IB Levels)_
 - 🔵 **2 kids video(s) marked Made for Kids on purpose** — Fine as-is. Kids videos don't hurt your other videos, but they get no comments, notifications or end screens.
 - 🔵 **Shorts average more views (199 vs 26)** — Lean into Shorts for reach; use the other format to convert viewers.
 
@@ -165,7 +165,7 @@ _skipped: Add KICK_CLIENT_ID / KICK_CLIENT_SECRET secrets (kick.com → Settings
 
 **Profile:** screenname: buyittradeit · followers_total: 4 · videos_total: 52 · views_total: 14 · url: https://www.dailymotion.com/buyit_pzd38
 
-**Stats:** posts analyzed: 52 · avg views: 0.3 · median views: 0.0 · total views: 14 · posts per week: 6.5 · days since last post: 3 · zero views posts: 39 · avg views with link: 0.3 · avg views no link: 0.2 · best weekday: Sun (avg 0.7) · best hour local: 22:00 (avg 1.0)
+**Stats:** posts analyzed: 52 · avg views: 0.3 · median views: 0.0 · total views: 14 · posts per week: 6.5 · days since last post: 5 · zero views posts: 39 · avg views with link: 0.3 · avg views no link: 0.2 · best weekday: Sun (avg 0.7) · best hour local: 22:00 (avg 1.0)
 
 - 🔴 **75% of posts got 0 views** — Posts are not being shown to anyone. Check for labels/flags on the account, and test posts without links, with an image, at a different time of day.
 - 🟠 **52 of 52 videos have no tags** — Dailymotion search leans on tags — add 5-10 per video. _(e.g. Traveling Time with AI – Part 1: The Two Bushes; Tradingview; Chart Reader: Is This Chart Bullish or Bearish? Free AI Tool)_
@@ -195,12 +195,12 @@ _skipped: Add KICK_CLIENT_ID / KICK_CLIENT_SECRET secrets (kick.com → Settings
 
 ## Bluesky
 
-**Profile:** handle: buyittradeit.bsky.social · followers: 67 · following: 93 · posts: 198
+**Profile:** handle: buyittradeit.bsky.social · followers: 69 · following: 95 · posts: 202
 
-**Stats:** posts analyzed: 179 · avg engagement: 0.3 · median engagement: 0.0 · total engagement: 58 · posts per week: 2.4 · days since last post: 0 · zero engagement posts: 136 · avg engagement with link: 0.4 · avg engagement no link: 0.3 · avg engagement hashtags: 0.5 · avg engagement no hashtags: 0.2 · best weekday: Fri (avg 0.5) · best hour local: 08:00 (avg 1.4)
+**Stats:** posts analyzed: 182 · avg engagement: 0.3 · median engagement: 0.0 · total engagement: 59 · posts per week: 2.5 · days since last post: 0 · zero engagement posts: 138 · avg engagement with link: 0.4 · avg engagement no link: 0.3 · avg engagement hashtags: 0.5 · avg engagement no hashtags: 0.2 · best weekday: Fri (avg 0.5) · best hour local: 08:00 (avg 1.4)
 
 - 🟠 **13 link posts show a card with no image** — Your page is missing og:image (see the Site section) or the card was attached before it loaded.
-- 🟠 **76% of posts got 0 engagement (small audience: 67 followers)** — Not a penalty — just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, post at your best hour (below), and follow/engage with people who post about the same topics.
+- 🟠 **76% of posts got 0 engagement (small audience: 69 followers)** — Not a penalty — just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, post at your best hour (below), and follow/engage with people who post about the same topics.
 - 🟡 **No Bluesky banner image** — Add a banner — profiles without one look inactive.
 - 🟡 **20 images posted without alt text** — Add alt text — Bluesky users and feeds favor it.
 - 🔵 **Using a .bsky.social handle** — You can switch your handle to your own domain (e.g. @buyittradeit.com) — a free verified-looking handle that also links your site.
@@ -221,22 +221,22 @@ Play: buyi](https://bsky.app/profile/buyittradeit.bsky.social/post/3mz6cskjvkk2x
 
 ## Mastodon
 
-**Profile:** acct: @buyittradeit@mastodon.social · followers: 3 · following: 18 · posts: 34 · bot: False
+**Profile:** acct: @buyittradeit@mastodon.social · followers: 3 · following: 19 · posts: 38 · bot: False
 
-**Stats:** posts analyzed: 27 · avg engagement: 0.3 · median engagement: 0.0 · total engagement: 7 · posts per week: 9.9 · days since last post: 0 · zero engagement posts: 22 · avg engagement with link: 0.4 · avg engagement no link: 0.2 · avg engagement hashtags: 0.3 · avg engagement no hashtags: 0.1 · best weekday: Thu (avg 0.8) · best hour local: 18:00 (avg 1.0)
+**Stats:** posts analyzed: 30 · avg engagement: 0.3 · median engagement: 0.0 · total engagement: 8 · posts per week: 10.0 · days since last post: 0 · zero engagement posts: 24 · avg engagement with link: 0.3 · avg engagement no link: 0.2 · avg engagement hashtags: 0.3 · avg engagement no hashtags: 0.1 · best weekday: Thu (avg 0.6) · best hour local: 18:00 (avg 1.0)
 
 - 🟠 **4 posts marked sensitive/CW** — Drop the content warning on normal posts; it hides them behind a click.
 - 🟠 **1 images without alt text** — Mastodon culture strongly favors alt text; many users won't boost images without it.
-- 🟠 **81% of posts got 0 engagement (small audience: 3 followers)** — Not a penalty — just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, post at your best hour (below), and follow/engage with people who post about the same topics.
+- 🟠 **80% of posts got 0 engagement (small audience: 3 followers)** — Not a penalty — just a small reach. Grow it: reply to bigger accounts in your niche, use 2-4 hashtags, post at your best hour (below), and follow/engage with people who post about the same topics.
 - 🟡 **No header image** — Upload a header banner.
 
 <details><summary>Top performers</summary>
 
 - [On Fed days, the 2:00 PM ET statement and the 2:30 press conference can move ES and NQ quickly, and ](https://mastodon.social/@buyittradeit/117645765454387939) — engagement: 3 2026-11-19
+- [Before taking a trade on ES, NQ, SPY, QQQ, BTC, or natural gas, I pull up the Expected Move Calculat](https://mastodon.social/@buyittradeit/117769981340701646) — engagement: 1 2026-12-11
 - [Nasdaq futures (NQ) expected moves, mapped out. Anchor 26,895.50. One standard deviation today is ±5](https://mastodon.social/@buyittradeit/117742315263002547) — engagement: 1 2026-12-06
 - [Bitcoin is about 30% lower than this time last year, hovering around $64K.  Largest put position on ](https://mastodon.social/@buyittradeit/117666955428821422) — engagement: 1 2026-11-23
 - [Kraken is giving away €500,000 to one winner in its Holiday Deposit Sweepstakes (Nov 20 – Jan 7). En](https://mastodon.social/@buyittradeit/117650127244989148) — engagement: 1 2026-11-20
-- [A free seasonality heatmap for the S&amp;P 500 and the Nasdaq-100. You can also drop in a CSV from Y](https://mastodon.social/@buyittradeit/117649421978814625) — engagement: 1 2026-11-20
 
 </details>
 
@@ -252,21 +252,21 @@ _skipped: No username in config.yml_
 
 **Stats:** note: No TUMBLR_API_KEY: metadata from RSS only (no notes counts). · posts analyzed: 20
 
-- 🟡 **8 posts use fewer than 5 tags** — Add more tags (topic, product type, audience).
+- 🟡 **7 posts use fewer than 5 tags** — Add more tags (topic, product type, audience).
 
 ## Pinterest
 
-**Stats:** recent pins in feed: 24 · note: Pinterest RSS shows your latest ~25 pins (no view/save counts). Add an API token later for analytics. · days since last pin: 3
+**Stats:** recent pins in feed: 24 · note: Pinterest RSS shows your latest ~25 pins (no view/save counts). Add an API token later for analytics. · days since last pin: 0
 
 - 🟠 **2 of 24 recent pins have short/empty descriptions** — Pinterest is a search engine: write 1-2 keyword sentences ("printable Christmas activity pack for kids").
 
 <details><summary>Top performers</summary>
 
+- [Check daily, weekly, and monthly 1 and 2 sigma expected move levels from VIX, VX](https://www.pinterest.com/pin/1101341283919692109/) —  2026-12-11
+- [Looking for a fun way to help kids build reading skills at home? Scan the QR cod](https://www.pinterest.com/pin/1101341283919672961/) —  2026-12-11
 - [Traveling Time with AI – Part 1: The Two Bushes + @dailymotion](https://www.pinterest.com/pin/1101341283919302734/) —  2026-12-06
 - [Print your own Christmas gift wrap and matching gift tags at home. Instant downl](https://www.pinterest.com/pin/1101341283919237892/) —  2026-12-05
 - [Learn first signs together. ASL Starter Flash Cards for beginners are $2 during ](https://www.pinterest.com/pin/1101341283918899621/) —  2026-12-01
-- [Six lifelike horse prints for a living room, farmhouse or a horse lover's bedroo](https://www.pinterest.com/pin/1101341283918846473/) —  2026-11-30
-- [Black Friday through Dec 3: the Volatility Pro Pack, $9.99. Tools to help you re](https://www.pinterest.com/pin/1101341283918809390/) —  2026-11-29
 
 </details>
 
