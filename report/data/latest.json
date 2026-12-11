@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T18:11:57.705452-05:00",
+  "generated": "2026-12-11T18:40:10.340818-05:00",
   "results": [
     {
       "platform": "Site: buyittradeit.com",
@@ -14,7 +14,7 @@
         "sitemap_urls": 21,
         "pages_crawled": 24,
         "avg_words_per_page": 470,
-        "avg_response_s": 0.03
+        "avg_response_s": 0.16
       },
       "findings": [
         {
@@ -128,9 +128,9 @@
       "stats": {
         "sitemap_urls": 441,
         "pages_crawled": 600,
-        "closed_store_links": 520,
+        "closed_store_links": 511,
         "avg_words_per_page": 771,
-        "avg_response_s": 0.09
+        "avg_response_s": 0.08
       },
       "findings": [
         {
@@ -184,7 +184,7 @@
         },
         {
           "severity": "high",
-          "title": "510 pages still use the closed store (520 links or images)",
+          "title": "510 pages still use the closed store (511 links or images)",
           "fix": "Re-point buy buttons to Payhip/TpT, move store-hosted images into the site, and remove store cross-links before the store shuts down.",
           "detail": "e.g. /, /3d-printables, /brightzy, /budget-finance \u2026",
           "platform": "Site: buyitprintables.com"
@@ -207,7 +207,7 @@
           "severity": "medium",
           "title": "5 pages in the sitemap that no other page links to",
           "fix": "Link them from the home page or a section page \u2014 unlinked pages get crawled rarely and rank poorly.",
-          "detail": "e.g. /ornaments, /cozy-cabin-set, /create-pencil-print, /realistic-armadillo-desert-set \u2026",
+          "detail": "e.g. /realistic-armadillo-desert-set, /ornaments, /cozy-cabin-set, /christmas-tree-ornaments-printable \u2026",
           "platform": "Site: buyitprintables.com"
         }
       ],
